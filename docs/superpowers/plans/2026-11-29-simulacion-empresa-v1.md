@@ -81,7 +81,7 @@ Forma futura de `empresa` cuando exista (no se crea en V1, pero el generador deb
 
 ---
 
-### Tarea 1: Esquema y estado inicial de la partida
+### Task 1: Esquema y estado inicial de la partida
 
 **Files:**
 - Create: `simulacion/estado/partida.json`
@@ -108,7 +108,7 @@ git commit -m "feat: add initial game state and schema docs"
 
 ---
 
-### Tarea 2: Generador del panel visual (dashboard)
+### Task 2: Generador del panel visual (dashboard)
 
 **Files:**
 - Create: `simulacion/motor/generar_dashboard.py`
@@ -241,7 +241,7 @@ git commit -m "feat: add dashboard generator with tests"
 
 ---
 
-### Tarea 3: Catálogo inicial de eventos realistas
+### Task 3: Catálogo inicial de eventos realistas
 
 **Files:**
 - Create: `simulacion/eventos/catalogo.md`
@@ -276,7 +276,7 @@ git commit -m "feat: add initial catalog of realistic construction-business even
 
 ---
 
-### Tarea 4: Instrucciones del director de juego y guía rápida
+### Task 4: Instrucciones del director de juego y guía rápida
 
 **Files:**
 - Create: `CLAUDE.md`
