@@ -1,13 +1,12 @@
 {
-  "calendario": { "fecha_simulada": "2027-10-04", "semana_numero": 40 },
+  "calendario": { "fecha_simulada": "2027-10-11", "semana_numero": 41 },
   "economia": {
-    "dinero_disponible": 10275,
+    "dinero_disponible": 10040,
     "deudas": 0,
     "ingresos_mensuales": [
       { "fuente": "Coordinación atletismo", "importe": 250 }
     ],
-    "gastos_mensuales": 1220,
-    "iva_pendiente_hacienda": 105,
+    "gastos_mensuales": 1270,
     "objetivo_colchon_autonomo": {
       "minimo": 15000,
       "maximo": 20000,
@@ -21,8 +20,8 @@
     "atletismo": { "rol": "Coordinación y entrenamientos", "horas_semana": 6 }
   },
   "personal": {
-    "energia": 26,
-    "estres": 30,
+    "energia": 29,
+    "estres": 28,
     "reputacion_construccion": 61,
     "contactos": [
       { "nombre": "Mikel (compañero de atletismo)", "relacion": "contacto personal", "nota": "primer trabajo completado: habitación pintada y grieta arreglada, cobrado 220 € en efectivo sin factura; contento con el resultado" },
@@ -39,7 +38,8 @@
       { "nombre": "Dani (amigo)", "relacion": "cliente, trabajo completado, primera factura", "nota": "le contrató un trabajo de dos días precisamente para que Raghib pudiera facturarlo ya dado de alta. Primera factura real de su vida: 300 € + 21% IVA = 363 €, cobrados en efectivo. De esos 363 €, 63 € son IVA que no es suyo: lo ha cobrado en nombre de Hacienda y tendrá que liquidarlo en su próxima declaración trimestral." },
       { "nombre": "Miguel (coordinador del patronato de atletismo)", "relacion": "cliente institucional, trabajo completado", "nota": "favor de dos días (pintura/arreglos en una sala del patronato), sin relación ya con el tema del paro. Al ser una entidad, le pidieron factura: 200 € + IVA = 242 €, pagados por transferencia (su primer cobro que no es en efectivo). 42 € más de IVA pendiente de liquidar." },
       { "nombre": "Sr. Puig (local comercial)", "relacion": "cliente, trabajo completado", "nota": "local comercial terminado antes de lo previsto, gracias a tener ya tiempo completo libre. Cobrados 450 €, menos 40 € de material." },
-      { "nombre": "Sonia (referida del patronato)", "relacion": "cliente, trabajo completado", "nota": "habitación y pasillo repintados sin problemas. Cobrados 220 €, menos 20 € de material." }
+      { "nombre": "Sonia (referida del patronato)", "relacion": "cliente, trabajo completado", "nota": "habitación y pasillo repintados sin problemas. Cobrados 220 €, menos 20 € de material." },
+      { "nombre": "Gestoría (sin nombre concretado)", "relacion": "proveedor de servicios", "nota": "contratada por 50 €/mes para llevar las declaraciones trimestrales (IVA, IRPF) y la contabilidad básica. Con ella, liquidó el IVA pendiente del tercer trimestre (105 €) y un pequeño pago fraccionado de IRPF (80 €) por los meses que lleva de alta." }
     ],
     "formacion": [
       "Grado en Relaciones Laborales y Recursos Humanos",
@@ -100,6 +100,7 @@
     { "semana": 36, "resumen": "A raíz del trabajo con Miguel, otra persona vinculada al patronato de atletismo preguntó por disponibilidad para septiembre/octubre, sin concretar nada. Entra septiembre: sueldo y atletismo (+1.750 €), gastos fijos (-1.220 €)." },
     { "semana": 37, "resumen": "Último tramo en Nippon Express: cerró bien la salida, dejando el equipo organizado, y en paralelo cerró presupuesto con Puig para el local comercial (450 €) y con Sonia, referida del patronato, para repintar una habitación y un pasillo (220 €), ambos para octubre. El 15 de septiembre, tal y como había decidido, dejó Nippon Express de verdad: el sueldo sale de sus ingresos mensuales, sus horas libres suben a 42 a la semana, y cobra el pago único del paro (2.280 €) que había confirmado. Primera vez en toda la partida sin sueldo fijo: todo depende ya del negocio. El máster termina en dos semanas." },
     { "semana": 38, "resumen": "Con tiempo completo real por primera vez (ya sin Nippon Express), hizo el local comercial de Puig (450 €) y la casa de Sonia (220 €) antes de lo previsto, sin agobios, priorizando estudiar para los exámenes del máster." },
-    { "semana": 39, "resumen": "Aprobó el máster en Prevención de Riesgos Laborales. Al llegar la fecha de fin (30 de septiembre), sus horas del máster se liberaron solas: horas_libres_semana sube a 48. Entra octubre: ya sin sueldo de Nippon Express, solo entra la coordinación de atletismo (+250 €) y salen los gastos fijos (-1.220 €) — primer mes con déficit si no factura, cubierto de sobra por lo ahorrado." }
+    { "semana": 39, "resumen": "Aprobó el máster en Prevención de Riesgos Laborales. Al llegar la fecha de fin (30 de septiembre), sus horas del máster se liberaron solas: horas_libres_semana sube a 48. Entra octubre: ya sin sueldo de Nippon Express, solo entra la coordinación de atletismo (+250 €) y salen los gastos fijos (-1.220 €) — primer mes con déficit si no factura, cubierto de sobra por lo ahorrado." },
+    { "semana": 40, "resumen": "Organizó el negocio antes de lanzarse a fondo: contrató una gestoría (50 €/mes, ahora dentro de gastos_mensuales, que sube a 1.270 €) que liquidó el IVA pendiente del tercer trimestre (105 €) y un pequeño pago fraccionado de IRPF (80 €). Asume que octubre puede cerrar en pérdidas si el negocio no factura lo suficiente para cubrir los gastos fijos sin el sueldo de Nippon Express; a partir de aquí, enfoque total en captar clientes." }
   ]
 }
