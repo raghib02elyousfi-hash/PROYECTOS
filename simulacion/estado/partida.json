@@ -1,5 +1,5 @@
 {
-  "calendario": { "fecha_simulada": "2027-01-11", "semana_numero": 2 },
+  "calendario": { "fecha_simulada": "2027-01-18", "semana_numero": 3 },
   "economia": {
     "dinero_disponible": 4000,
     "deudas": 0,
@@ -16,18 +16,19 @@
     "atletismo": { "rol": "Coordinación y entrenamientos", "horas_semana": 6 }
   },
   "personal": {
-    "energia": 68,
-    "estres": 32,
+    "energia": 66,
+    "estres": 33,
     "reputacion_construccion": 0,
     "contactos": [],
     "formacion": [
       "Grado en Relaciones Laborales y Recursos Humanos",
       "Máster en Prevención de Riesgos Laborales (en curso)"
     ],
-    "conocimiento_construccion": "básico (ha investigado la competencia local)"
+    "conocimiento_construccion": "básico: conoce precios orientativos de la competencia y las diferencias entre autónomo y sociedad limitada, pero no ha decidido nada ni tiene experiencia práctica"
   },
   "empresa": null,
   "historial_eventos": [
-    { "semana": 1, "resumen": "Dedicó sus horas libres a mirar reformistas y constructoras de su zona en Instagram y Google: hay más competencia de la que esperaba (varias cuadrillas y un par de empresas medianas) en un radio de 15-20 km." }
+    { "semana": 1, "resumen": "Dedicó sus horas libres a mirar reformistas y constructoras de su zona en Instagram y Google: hay más competencia de la que esperaba (varias cuadrillas y un par de empresas medianas) en un radio de 15-20 km." },
+    { "semana": 2, "resumen": "Investigó cuánto cobra la competencia por reformas pequeñas (baño, pintar una habitación) para tener una referencia de precios, y empezó a leer sobre las diferencias entre darse de alta como autónomo y constituir una sociedad limitada." }
   ]
 }
