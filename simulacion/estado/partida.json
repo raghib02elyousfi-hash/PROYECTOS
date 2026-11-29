@@ -1,5 +1,5 @@
 {
-  "calendario": { "fecha_simulada": "2027-05-24", "semana_numero": 21 },
+  "calendario": { "fecha_simulada": "2027-05-31", "semana_numero": 22 },
   "economia": {
     "dinero_disponible": 3475,
     "deudas": 0,
@@ -21,7 +21,7 @@
     "atletismo": { "rol": "Coordinación y entrenamientos", "horas_semana": 6 }
   },
   "personal": {
-    "energia": 49,
+    "energia": 48,
     "estres": 25,
     "reputacion_construccion": 28,
     "contactos": [
@@ -31,13 +31,13 @@
       { "nombre": "Laura y David (cliente de Habitissimo)", "relacion": "cliente, trabajo completado", "nota": "reforma completa del baño terminada y cobrada entera (2.300 € en efectivo, sin factura). Muy contentos con el resultado; han dicho que lo recomendarán y le han dejado hacer fotos del baño terminado para que las use." },
       { "nombre": "Carlos (fontanero autónomo)", "relacion": "subcontratista", "nota": "terminó su parte: encontró una tubería vieja corroída detrás de la pared que no estaba prevista y hubo que cambiarla también. Cobrado y pagado: 580 € en total (500 € acordados + 80 € por la tubería extra). Él factura lo suyo por su cuenta." },
       { "nombre": "Elena (madre de un atleta del club)", "relacion": "cliente, trabajo completado", "nota": "salón repintado sin problemas, con la furgoneta ya para mover el material. Cobrado 180 € en efectivo, menos 30 € de pintura. Contenta con el resultado." },
-      { "nombre": "Berta (vecina de Elena)", "relacion": "lead, aclarado, sin presupuesto todavía", "nota": "tras preguntarle con calma, es una valla de jardín de su casa (1,5-2 m), no una fachada de edificio: nada de andamios ni trabajo en altura serio. Sigue siendo exterior y dependiente del tiempo (necesita días secos antes y después de pintar), con pintura específica para exterior, más cara que la de interior. Todavía sin presupuesto." }
+      { "nombre": "Berta (vecina de Elena)", "relacion": "cliente, trabajo programado", "nota": "visitó la valla en persona: detectó un par de listones de madera podridos y le ofreció cambiarlos antes de pintar. Presupuesto aceptado: 390 € en total (350 € pintura + 40 € por los listones), a pagar al terminar. Pendiente de encontrar unos días secos para hacerlo." }
     ],
     "formacion": [
       "Grado en Relaciones Laborales y Recursos Humanos",
       "Máster en Prevención de Riesgos Laborales (en curso)"
     ],
-    "conocimiento_construccion": "incipiente, pero con su primer trabajo grande completado (reforma de baño con fontanero subcontratado) y el susto de la radial como aviso serio sobre no trabajar agotado; ahora sabe que el exterior exige pintura específica resistente a la intemperie y días secos antes y después de pintar, y que conviene preguntar bien el alcance real antes de asumir que algo es más complejo de lo que es"
+    "conocimiento_construccion": "incipiente, pero con su primer trabajo grande completado (reforma de baño con fontanero subcontratado) y el susto de la radial como aviso serio sobre no trabajar agotado; sabe que el exterior exige pintura resistente a la intemperie y días secos, pregunta bien el alcance antes de presuponer complejidad, y ya detecta por su cuenta problemas que el cliente ni mencionó (los listones podridos de Berta)"
   },
   "empresa": null,
   "historial_eventos": [
@@ -60,6 +60,7 @@
     { "semana": 17, "resumen": "Decidió que todavía no es el momento de darse de alta: quiere más colchón de ahorro antes de dar el salto. Fijó su propia estrategia: el día que se dé de alta como autónomo, deja Nippon Express (todavía no ha pasado nada de esto, solo es el plan). Semana tranquila, sin trabajos nuevos, recuperando ritmo. Entra mayo: sueldo y atletismo (+1.750 €), gastos fijos (-1.100 €)." },
     { "semana": 18, "resumen": "Fijó su número exacto: entre 15.000 € y 20.000 € de colchón antes de darse de alta y dejar Nippon Express. Compró una furgoneta de segunda mano por 4.200 € para llevar material a las obras, lo que también le añade un gasto fijo nuevo: seguro del vehículo (+40 €/mes en gastos_mensuales, ahora 1.140 €). El trabajo de Elena sigue pendiente, programado para pronto." },
     { "semana": 19, "resumen": "Hizo el trabajo de Elena (repintar el salón) sin incidentes, ya con la furgoneta para mover el material: cobró 180 €, menos 30 € de pintura. En paralelo siguió buscando clientes y le salió un nuevo lead: Berta, vecina de Elena, interesada en pintar la fachada o la valla exterior de su casa, un tipo de trabajo distinto (exterior, dependiente del tiempo) a lo que ha hecho hasta ahora." },
-    { "semana": 20, "resumen": "Antes de responder a Berta, se estudió bien el trabajo exterior: pintura resistente a la intemperie, necesidad de días secos antes y después, riesgos de trabajo en altura si fuera una fachada. Al preguntarle con calma a Berta, resultó ser 'solo' una valla de jardín de 1,5-2 m, mucho más simple que una fachada de edificio. Todavía no le ha dado presupuesto." }
+    { "semana": 20, "resumen": "Antes de responder a Berta, se estudió bien el trabajo exterior: pintura resistente a la intemperie, necesidad de días secos antes y después, riesgos de trabajo en altura si fuera una fachada. Al preguntarle con calma a Berta, resultó ser 'solo' una valla de jardín de 1,5-2 m, mucho más simple que una fachada de edificio. Todavía no le ha dado presupuesto." },
+    { "semana": 21, "resumen": "Fue a ver la valla de Berta en persona. Se fijó en un par de listones de madera podridos que ella no había mencionado y le ofreció cambiarlos antes de pintar. Presupuesto aceptado: 390 € en total (350 € pintura + 40 € listones), a pagar al terminar, pendiente de encontrar días secos para hacerlo." }
   ]
 }
