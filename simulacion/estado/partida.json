@@ -1,7 +1,7 @@
 {
-  "calendario": { "fecha_simulada": "2027-03-29", "semana_numero": 13 },
+  "calendario": { "fecha_simulada": "2027-04-05", "semana_numero": 14 },
   "economia": {
-    "dinero_disponible": 5235,
+    "dinero_disponible": 4935,
     "deudas": 0,
     "ingresos_mensuales": [
       { "fuente": "Nippon Express", "importe": 1500 },
@@ -16,15 +16,16 @@
     "atletismo": { "rol": "Coordinación y entrenamientos", "horas_semana": 6 }
   },
   "personal": {
-    "energia": 36,
-    "estres": 37,
-    "reputacion_construccion": 8,
+    "energia": 33,
+    "estres": 38,
+    "reputacion_construccion": 10,
     "contactos": [
       { "nombre": "Mikel (compañero de atletismo)", "relacion": "contacto personal", "nota": "primer trabajo completado: habitación pintada y grieta arreglada, cobrado 220 € en efectivo sin factura; contento con el resultado" },
       { "nombre": "Su padre", "relacion": "familia, ex-albañil", "nota": "ayudó con la demolición del baño de Laura y David; se encargará con Raghib del alicatado y los acabados el fin de semana que viene" },
       { "nombre": "Iñigo (amigo de Mikel)", "relacion": "contacto personal", "nota": "trabajo completado en solitario (puerta ajustada y pasillo repintado), cobrado 90 € en efectivo sin factura; contento, aunque la puerta le costó dos intentos" },
-      { "nombre": "Laura y David (cliente de Habitissimo)", "relacion": "cliente nuevo, sin relación personal previa", "nota": "reforma completa del baño por 2.300 € en efectivo, sin factura, sin garantía formal (300 € ya adelantados). Demolición y tuberías ya hechas; falta alicatado y acabados el fin de semana que viene." },
-      { "nombre": "Carlos (fontanero autónomo)", "relacion": "subcontratista", "nota": "terminó su parte: encontró una tubería vieja corroída detrás de la pared que no estaba prevista y hubo que cambiarla también. Cobrado y pagado: 580 € en total (500 € acordados + 80 € por la tubería extra). Él factura lo suyo por su cuenta." }
+      { "nombre": "Laura y David (cliente de Habitissimo)", "relacion": "cliente nuevo, sin relación personal previa", "nota": "reforma completa del baño por 2.300 € en efectivo, sin factura, sin garantía formal (300 € ya adelantados, 2.000 € pendientes al terminar). Demolición y tuberías ya hechas; materiales de alicatado y sanitarios ya comprados; falta alicatado y acabados el fin de semana que viene." },
+      { "nombre": "Carlos (fontanero autónomo)", "relacion": "subcontratista", "nota": "terminó su parte: encontró una tubería vieja corroída detrás de la pared que no estaba prevista y hubo que cambiarla también. Cobrado y pagado: 580 € en total (500 € acordados + 80 € por la tubería extra). Él factura lo suyo por su cuenta." },
+      { "nombre": "Elena (madre de un atleta del club)", "relacion": "lead nuevo, sin decidir", "nota": "ha visto las fotos del trabajo de Mikel e Iñigo y preguntó si Raghib repintaría su salón; todavía sin presupuesto ni fecha" }
     ],
     "formacion": [
       "Grado en Relaciones Laborales y Recursos Humanos",
@@ -45,6 +46,7 @@
     { "semana": 9, "resumen": "Habló con los clientes del baño (Laura y David) y fue transparente: sin alta todavía, solo dos trabajos pequeños de experiencia. Ellos, con presupuestos de 5.000-6.000 € de profesionales encima de la mesa, aceptaron sus condiciones: 2.300 € en efectivo, sin factura ni garantía formal, adelantando 300 € para materiales (+300 €). Se comprometió sin tener resuelto cómo cubrir la parte de fontanería y alicatado, en las que no tiene ninguna experiencia." },
     { "semana": 10, "resumen": "Decidió no arriesgar la parte de fontanería: contrató a Carlos, un fontanero autónomo, por 500 € para las tuberías y conexiones del baño de Laura y David, a pagar cuando termine. Él mismo, con su padre, se encargará del alicatado y los acabados. Carlos, que sí está dado de alta, se sorprendió un poco de que Raghib no lo esté, pero siguió adelante." },
     { "semana": 11, "resumen": "Cuadró el calendario con su padre y con Carlos: demolición y tuberías un fin de semana largo (jueves a domingo), dos días de secado del impermeabilizante, y alicatado y acabados el fin de semana siguiente. El problema: el tramo de jueves y viernes no lo cubren sus horas libres normales — necesitaría pedir dos días de vacaciones en Nippon Express para tener tiempo seguido. Todavía no lo ha pedido." },
-    { "semana": 12, "resumen": "Pidió los dos días de vacaciones en Nippon Express para el jueves y el viernes; se los aprobaron sin problema. Dijo abiertamente que si este trabajo le va bien, se plantea dejar Nippon Express más adelante para centrarse por completo en el negocio (de momento es solo una intención, nada ha cambiado en su empleo). Jueves a domingo: demolición del baño con su padre y tuberías con Carlos. Al abrir la pared apareció una tubería vieja corroída que no estaba prevista; Carlos la cambió también, cobrando 580 € en total en vez de los 500 € acordados, ya pagados. Toca ahora esperar dos días de secado del impermeabilizante antes del alicatado." }
+    { "semana": 12, "resumen": "Pidió los dos días de vacaciones en Nippon Express para el jueves y el viernes; se los aprobaron sin problema. Dijo abiertamente que si este trabajo le va bien, se plantea dejar Nippon Express más adelante para centrarse por completo en el negocio (de momento es solo una intención, nada ha cambiado en su empleo). Jueves a domingo: demolición del baño con su padre y tuberías con Carlos. Al abrir la pared apareció una tubería vieja corroída que no estaba prevista; Carlos la cambió también, cobrando 580 € en total en vez de los 500 € acordados, ya pagados. Toca ahora esperar dos días de secado del impermeabilizante antes del alicatado." },
+    { "semana": 13, "resumen": "En los días de secado no descansó: compró los materiales que faltaban (azulejos, sanitarios, grifería) por 950 €, y siguió moviendo la voz del negocio. Le salió un nuevo lead, Elena, madre de un atleta del club, interesada en repintar su salón, todavía sin presupuesto. Entra abril: sueldo y atletismo (+1.750 €), gastos fijos (-1.100 €)." }
   ]
 }
