@@ -144,13 +144,19 @@ Raghib eligió la opción 3.
     para una constructora: prevención de riesgos y gestión de personal).
   - Estas cifras concretas son una propuesta de partida y se pueden ajustar
     antes de empezar a jugar.
-  - Estos compromisos **evolucionan** con el calendario simulado y con lo
-    que pase en la partida: el máster en PRL tiene una fecha de fin que
-    liberará horas cuando llegue, y el trabajo en Nippon Express (horario,
-    posibles ascensos, reducción de jornada o dejar el empleo) puede cambiar
-    por eventos propios del trabajo o como consecuencia de cómo vaya la
-    empresa. El archivo de estado debe modelar estos compromisos como algo
-    que cambia con el tiempo, no como una constante fija.
+  - Estos compromisos **evolucionan**, pero el cambio lo trae Raghib, no el
+    sistema por su cuenta: el máster en PRL tiene una fecha de fin real que
+    libera horas cuando el calendario simulado llega a ella, y cosas como un
+    ascenso, reducir jornada o dejar el trabajo en Nippon Express ocurren
+    cuando él las decide y las cuenta en la conversación (p. ej. "esta
+    semana pido reducir jornada para dedicarle más tiempo a la obra"), no
+    porque Claude dispare ese cambio de forma autónoma sin que él lo haya
+    planteado. Claude sí puede narrar hechos del día a día del trabajo
+    (una evaluación, una sobrecarga puntual) como contexto, pero la decisión
+    de que algo cambie de verdad es suya. El archivo de estado debe modelar
+    estos compromisos como algo que cambia con el tiempo y con esas
+    decisiones, no como una constante fija ni como algo que el motor altera
+    por sorpresa.
 
 ## Alcance de la V1
 
