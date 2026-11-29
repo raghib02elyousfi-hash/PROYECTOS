@@ -1,19 +1,13 @@
 {
-  "calendario": { "fecha_simulada": "2027-09-13", "semana_numero": 37 },
+  "calendario": { "fecha_simulada": "2027-09-20", "semana_numero": 38 },
   "economia": {
-    "dinero_disponible": 8355,
+    "dinero_disponible": 10635,
     "deudas": 0,
     "ingresos_mensuales": [
-      { "fuente": "Nippon Express", "importe": 1500 },
       { "fuente": "Coordinación atletismo", "importe": 250 }
     ],
     "gastos_mensuales": 1220,
     "iva_pendiente_hacienda": 105,
-    "pago_unico_paro_pendiente": {
-      "importe": 2280,
-      "meses_derecho": 3,
-      "condicion": "Confirmó un derecho a paro suspendido (no agotado) de un trabajo anterior a Nippon Express, reactivable al dejar Nippon Express. Se cobra en el momento en que formalice la baja en Nippon Express (septiembre, según su plan) y solicite la capitalización en pago único para autónomos. No se suma a dinero_disponible hasta que eso ocurra de verdad."
-    },
     "objetivo_colchon_autonomo": {
       "minimo": 15000,
       "maximo": 20000,
@@ -21,14 +15,14 @@
     }
   },
   "tiempo": {
-    "horas_libres_semana": 10,
-    "trabajo": { "empresa": "Nippon Express", "puesto": "Team leader", "horas_semana": 40, "estado": "activo", "aviso_dado": true, "fecha_fin_prevista": "2027-09-15", "plan_tras_dejarlo": "6h/día al negocio y 2-3h/día al máster hasta que termine en octubre; al llegar fecha_fin_prevista, horas_libres_semana sube a unas 42 y gastos pierden el sueldo de Nippon Express" },
+    "horas_libres_semana": 42,
+    "trabajo": { "empresa": "Nippon Express", "puesto": "Team leader", "horas_semana": 0, "estado": "finalizado", "fecha_fin": "2027-09-15" },
     "master": { "nombre": "Máster en Prevención de Riesgos Laborales", "fecha_fin": "2027-09-30", "horas_semana": 6 },
     "atletismo": { "rol": "Coordinación y entrenamientos", "horas_semana": 6 }
   },
   "personal": {
-    "energia": 32,
-    "estres": 27,
+    "energia": 30,
+    "estres": 34,
     "reputacion_construccion": 55,
     "contactos": [
       { "nombre": "Mikel (compañero de atletismo)", "relacion": "contacto personal", "nota": "primer trabajo completado: habitación pintada y grieta arreglada, cobrado 220 € en efectivo sin factura; contento con el resultado" },
@@ -44,14 +38,14 @@
       { "nombre": "Vecino de Puig (cocina)", "relacion": "cliente, trabajo completado", "nota": "cocina pintada; la grasa acumulada en las paredes le dio más trabajo de limpieza previa de lo esperado, sin coste extra. Cobrados 350 € en efectivo, menos 50 € de material." },
       { "nombre": "Dani (amigo)", "relacion": "cliente, trabajo completado, primera factura", "nota": "le contrató un trabajo de dos días precisamente para que Raghib pudiera facturarlo ya dado de alta. Primera factura real de su vida: 300 € + 21% IVA = 363 €, cobrados en efectivo. De esos 363 €, 63 € son IVA que no es suyo: lo ha cobrado en nombre de Hacienda y tendrá que liquidarlo en su próxima declaración trimestral." },
       { "nombre": "Miguel (coordinador del patronato de atletismo)", "relacion": "cliente institucional, trabajo completado", "nota": "favor de dos días (pintura/arreglos en una sala del patronato), sin relación ya con el tema del paro. Al ser una entidad, le pidieron factura: 200 € + IVA = 242 €, pagados por transferencia (su primer cobro que no es en efectivo). 42 € más de IVA pendiente de liquidar." },
-      { "nombre": "Sr. Puig (local comercial)", "relacion": "lead, sin presupuesto", "nota": "un tercer inmueble suyo, esta vez un local comercial pequeño, para antes de que entre un nuevo inquilino en octubre. Trabajo distinto a una vivienda (posible licencia según el uso del local); sin presupuesto todavía." },
-      { "nombre": "Referido del patronato (sin concretar)", "relacion": "lead, sin presupuesto", "nota": "a raíz del trabajo con Miguel, otra persona vinculada al patronato ha preguntado por disponibilidad para septiembre/octubre; sin concretar alcance ni precio." }
+      { "nombre": "Sr. Puig (local comercial)", "relacion": "cliente, trabajo programado para octubre", "nota": "presupuesto cerrado en 450 € para el local comercial, antes de que entre el nuevo inquilino en octubre." },
+      { "nombre": "Sonia (referida del patronato)", "relacion": "cliente, trabajo programado para octubre", "nota": "repintar una habitación y un pasillo de su casa; cerrado en 220 €, para octubre." }
     ],
     "formacion": [
       "Grado en Relaciones Laborales y Recursos Humanos",
       "Máster en Prevención de Riesgos Laborales (en curso)"
     ],
-    "conocimiento_construccion": "ya dado de alta como autónomo (modelo 036/037 y RETA, con tarifa plana); ha emitido su primera factura de verdad con IVA, y entiende que el dinero del IVA cobrado no es suyo hasta que lo liquide con Hacienda. Sigue con cuatro trabajos informales anteriores que no va a poder regularizar retroactivamente, y a partir de ahora puede facturar lo que venga."
+    "conocimiento_construccion": "ya dado de alta como autónomo (modelo 036/037 y RETA, con tarifa plana); ha emitido su primera factura de verdad con IVA, y entiende que el dinero del IVA cobrado no es suyo hasta que lo liquide con Hacienda. Sigue con trabajos informales anteriores que no va a poder regularizar retroactivamente. Desde el 15 de septiembre ya no tiene sueldo fijo: todo lo que entre a partir de ahora depende del negocio."
   },
   "empresa": {
     "estado": "activa",
@@ -60,7 +54,9 @@
     "proyectos": [
       { "cliente": "Sr. Puig (segundo piso)", "estado": "completado", "mes": "agosto 2027" },
       { "cliente": "Vecino de Puig (cocina)", "estado": "completado", "mes": "agosto 2027" },
-      { "cliente": "Miguel (patronato de atletismo)", "estado": "completado", "mes": "agosto 2027" }
+      { "cliente": "Miguel (patronato de atletismo)", "estado": "completado", "mes": "agosto 2027" },
+      { "cliente": "Sr. Puig (local comercial)", "estado": "programado", "mes": "octubre 2027" },
+      { "cliente": "Sonia (referida del patronato)", "estado": "programado", "mes": "octubre 2027" }
     ],
     "empleados": [],
     "cuentas": { "caja": 0, "deudas": 0 }
@@ -101,6 +97,7 @@
     { "semana": 33, "resumen": "Dio el aviso formal en Nippon Express: deja el trabajo, con fecha prevista de fin el 15 de septiembre (un mes de preaviso). Hasta octubre, mientras termina el máster (exámenes incluidos), repartirá el día entre 6 horas al negocio y 2-3 horas al máster. Nada cambia todavía en su empleo ni en sus horas libres: sigue trabajando en Nippon Express hasta esa fecha." },
     { "semana": 34, "resumen": "Dedicó el resto del preaviso solo a buscar clientes, sin trabajo manual, lo que le permitió recuperar energía de verdad por primera vez en semanas." },
     { "semana": 35, "resumen": "Le salió un tercer inmueble de Puig: un local comercial pequeño para antes de que entre un inquilino nuevo en octubre, distinto a una vivienda (podría necesitar licencia según el uso). Sin presupuesto todavía." },
-    { "semana": 36, "resumen": "A raíz del trabajo con Miguel, otra persona vinculada al patronato de atletismo preguntó por disponibilidad para septiembre/octubre, sin concretar nada. Entra septiembre: sueldo y atletismo (+1.750 €), gastos fijos (-1.220 €)." }
+    { "semana": 36, "resumen": "A raíz del trabajo con Miguel, otra persona vinculada al patronato de atletismo preguntó por disponibilidad para septiembre/octubre, sin concretar nada. Entra septiembre: sueldo y atletismo (+1.750 €), gastos fijos (-1.220 €)." },
+    { "semana": 37, "resumen": "Último tramo en Nippon Express: cerró bien la salida, dejando el equipo organizado, y en paralelo cerró presupuesto con Puig para el local comercial (450 €) y con Sonia, referida del patronato, para repintar una habitación y un pasillo (220 €), ambos para octubre. El 15 de septiembre, tal y como había decidido, dejó Nippon Express de verdad: el sueldo sale de sus ingresos mensuales, sus horas libres suben a 42 a la semana, y cobra el pago único del paro (2.280 €) que había confirmado. Primera vez en toda la partida sin sueldo fijo: todo depende ya del negocio. El máster termina en dos semanas." }
   ]
 }
