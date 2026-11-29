@@ -11,6 +11,7 @@
 | `calendario.semana_numero` | entero | Número de semana de la partida, desde 1. |
 | `economia` | objeto | Situación económica del jugador. |
 | `economia.dinero_disponible` | entero (puede ser negativo) | Ahorros disponibles en euros. Un valor negativo indica que no se puede cubrir un gasto o impago; se muestra con su signo. |
+| `economia.objetivo_colchon_autonomo` | objeto (opcional) | Regla propia del jugador, no del sistema: `minimo`/`maximo` en euros y una `nota`. Al llegar `dinero_disponible` a ese rango, el jugador puede decidir darse de alta como autónomo y dejar su empleo — pero solo si lo decide explícitamente en ese momento, igual que cualquier otro cambio de `tiempo.trabajo`. El panel no lee este campo. |
 | `economia.deudas` | entero | Deudas pendientes en euros. |
 | `economia.ingresos_mensuales` | lista de `{fuente, importe}` | Ingresos recurrentes al mes: `fuente` (texto) e `importe` (euros). |
 | `economia.gastos_mensuales` | entero | Gastos fijos mensuales en euros. |
