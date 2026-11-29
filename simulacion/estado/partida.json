@@ -1,7 +1,7 @@
 {
-  "calendario": { "fecha_simulada": "2027-07-05", "semana_numero": 27 },
+  "calendario": { "fecha_simulada": "2027-07-19", "semana_numero": 29 },
   "economia": {
-    "dinero_disponible": 4695,
+    "dinero_disponible": 5870,
     "deudas": 0,
     "ingresos_mensuales": [
       { "fuente": "Nippon Express", "importe": 1500 },
@@ -21,26 +21,27 @@
     "atletismo": { "rol": "Coordinación y entrenamientos", "horas_semana": 6 }
   },
   "personal": {
-    "energia": 43,
-    "estres": 23,
-    "reputacion_construccion": 30,
+    "energia": 22,
+    "estres": 29,
+    "reputacion_construccion": 42,
     "contactos": [
       { "nombre": "Mikel (compañero de atletismo)", "relacion": "contacto personal", "nota": "primer trabajo completado: habitación pintada y grieta arreglada, cobrado 220 € en efectivo sin factura; contento con el resultado" },
-      { "nombre": "Su padre", "relacion": "familia, ex-albañil", "nota": "hizo el alicatado y los acabados del baño con Raghib; sigue dispuesto a ayudarle en lo que venga" },
+      { "nombre": "Su padre", "relacion": "familia, ex-albañil", "nota": "ayudó con Berta y con el piso de Puig durante la semana fuerte de julio; sigue dispuesto a seguir echando una mano" },
       { "nombre": "Iñigo (amigo de Mikel)", "relacion": "contacto personal", "nota": "trabajo completado en solitario (puerta ajustada y pasillo repintado), cobrado 90 € en efectivo sin factura; contento, aunque la puerta le costó dos intentos" },
       { "nombre": "Laura y David (cliente de Habitissimo)", "relacion": "cliente, trabajo completado", "nota": "reforma completa del baño terminada y cobrada entera (2.300 € en efectivo, sin factura). Muy contentos con el resultado; han dicho que lo recomendarán y le han dejado hacer fotos del baño terminado para que las use." },
       { "nombre": "Carlos (fontanero autónomo)", "relacion": "subcontratista", "nota": "terminó su parte: encontró una tubería vieja corroída detrás de la pared que no estaba prevista y hubo que cambiarla también. Cobrado y pagado: 580 € en total (500 € acordados + 80 € por la tubería extra). Él factura lo suyo por su cuenta." },
       { "nombre": "Elena (madre de un atleta del club)", "relacion": "cliente, trabajo completado", "nota": "salón repintado sin problemas, con la furgoneta ya para mover el material. Cobrado 180 € en efectivo, menos 30 € de pintura. Contenta con el resultado." },
-      { "nombre": "Berta (vecina de Elena)", "relacion": "cliente, trabajo programado para julio", "nota": "visitó la valla en persona: detectó un par de listones de madera podridos y le ofreció cambiarlos antes de pintar. Presupuesto aceptado: 390 € en total (350 € pintura + 40 € por los listones), a pagar al terminar. Movido a julio, sin problema por su parte, para agruparlo con los demás trabajos." },
-      { "nombre": "Sr. Puig (propietario, varios pisos en alquiler)", "relacion": "cliente, trabajo programado para julio", "nota": "negoció con él: en vez de igualar la competencia (480 €) o mantener su precio inicial (650 €), ofreció 580 €, más cerca del suyo, explicando el cuidado del trabajo y la reforma de baño que ya tiene a sus espaldas. Puig aceptó, sin problema en esperar a julio, y ha insinuado que podría repetir con otros pisos si esto va bien." },
-      { "nombre": "Nuria (amiga de Laura y David)", "relacion": "cliente, trabajo programado para julio", "nota": "le recomendaron a Raghib tras ver el baño de Laura y David. Quiere repintar la habitación de su hijo y repasar un armario empotrado; presupuesto cerrado en 200 € en efectivo, programado para julio." },
-      { "nombre": "Javier (compañero de Nippon Express)", "relacion": "cliente, trabajo programado para julio", "nota": "arreglar un grifo que gotea y rejuntar unos azulejos del baño; cerrado por 120 € en efectivo, para julio." }
+      { "nombre": "Berta (vecina de Elena)", "relacion": "cliente, trabajo completado", "nota": "valla y listones terminados en la semana fuerte de julio. Cobrados los 390 € en efectivo. Contenta." },
+      { "nombre": "Sr. Puig (propietario, varios pisos en alquiler)", "relacion": "cliente, trabajo completado, posible repetición", "nota": "piso de dos habitaciones terminado (el inquilino anterior lo dejó más sucio y con más agujeros en la pared de lo esperado, algo más de trabajo de preparación de lo previsto, sin coste extra). Cobrados los 580 € en efectivo. Puig quedó satisfecho y ha hablado de otro piso suyo para agosto, sin cerrar todavía." },
+      { "nombre": "Nuria (amiga de Laura y David)", "relacion": "cliente, trabajo completado", "nota": "habitación infantil y armario terminados. Cobrados los 200 € en efectivo." },
+      { "nombre": "Javier (compañero de Nippon Express)", "relacion": "cliente, trabajo completado", "nota": "grifo arreglado y azulejos rejuntados. Cobrados los 120 € en efectivo." },
+      { "nombre": "Vecino de Puig (nuevo lead para agosto)", "relacion": "lead, sin presupuesto", "nota": "preguntó durante la semana de captación si Raghib tiene hueco en agosto para pintar una cocina; sin concretar todavía." }
     ],
     "formacion": [
       "Grado en Relaciones Laborales y Recursos Humanos",
       "Máster en Prevención de Riesgos Laborales (en curso)"
     ],
-    "conocimiento_construccion": "incipiente, pero con su primer trabajo grande completado (reforma de baño con fontanero subcontratado) y el susto de la radial como aviso serio sobre no trabajar agotado; sabe que el exterior exige pintura resistente a la intemperie y días secos, pregunta bien el alcance antes de presuponer complejidad, y ya detecta por su cuenta problemas que el cliente ni mencionó (los listones podridos de Berta)"
+    "conocimiento_construccion": "incipiente, pero con cuatro trabajos distintos completados en una sola semana (su semana más productiva hasta ahora) y un piso grande con posible cliente recurrente (Puig); vuelve a notar que, como antes del baño, ha vaciado una semana entera de vacaciones en trabajar sin descansar de verdad"
   },
   "empresa": null,
   "historial_eventos": [
@@ -69,6 +70,8 @@
     { "semana": 23, "resumen": "Negoció con Puig: en vez de igualar los 480 € de la competencia o mantener sus 650 € iniciales, ofreció un punto medio de 580 € más cerca de su precio, explicando el cuidado de su trabajo y la reforma de baño que ya ha completado. Puig aceptó y dejó caer que podría repetir con otros pisos si esto sale bien. Trabajo programado, fecha por confirmar." },
     { "semana": 24, "resumen": "Dedicó la semana a buscar clientes en vez de ejecutar trabajos. Movió el de Berta y el de Puig a julio, sin problema por su parte, para organizarlos junto a lo que fuera saliendo." },
     { "semana": 25, "resumen": "Siguió buscando clientes. Le llegaron dos cosas más: Nuria, amiga de Laura y David, recomendada tras ver el baño (200 €, habitación infantil y armario, cerrado para julio), y un compañero de Nippon Express que preguntó por un arreglo pequeño, todavía sin concretar. Ya tiene cuatro trabajos en cola para julio." },
-    { "semana": 26, "resumen": "Cerró el presupuesto con Javier, su compañero de Nippon Express: un grifo que gotea y rejuntar azulejos, 120 €. Con esto, organizó julio entero: Berta (390 €), Puig (580 €), Nuria (200 €) y Javier (120 €), un total de 1.290 € en trabajos ya cerrados para el mes. Entra julio: sueldo y atletismo (+1.750 €), gastos fijos (-1.140 €)." }
+    { "semana": 26, "resumen": "Cerró el presupuesto con Javier, su compañero de Nippon Express: un grifo que gotea y rejuntar azulejos, 120 €. Con esto, organizó julio entero: Berta (390 €), Puig (580 €), Nuria (200 €) y Javier (120 €), un total de 1.290 € en trabajos ya cerrados para el mes. Entra julio: sueldo y atletismo (+1.750 €), gastos fijos (-1.140 €)." },
+    { "semana": 27, "resumen": "Con dos semanas de vacaciones de Nippon Express, usó la primera entera para hacer los cuatro trabajos seguidos: Berta, luego el piso de Puig (el más grande; el inquilino anterior lo dejó más sucio y con más agujeros de lo esperado, sin coste extra), Nuria y Javier. Cobró los 1.290 € en efectivo entre los cuatro, con 115 € de materiales (pintura y rejuntado) para Puig, Nuria y Javier. Terminó la semana con energía muy baja (22/100): volvió a usar unas vacaciones para trabajar a tope en vez de descansar, como ya le pasó con el baño." },
+    { "semana": 28, "resumen": "Dedicó la segunda semana de vacaciones a buscar clientes para agosto en vez de ejecutar trabajos, lo que le permitió recuperar algo de energía. Puig ha hablado de otro piso suyo para agosto, sin cerrar todavía, y un vecino de Puig preguntó por pintar una cocina." }
   ]
 }
