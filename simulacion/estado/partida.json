@@ -1,7 +1,7 @@
 {
-  "calendario": { "fecha_simulada": "2027-04-26", "semana_numero": 17 },
+  "calendario": { "fecha_simulada": "2027-05-03", "semana_numero": 18 },
   "economia": {
-    "dinero_disponible": 6875,
+    "dinero_disponible": 7525,
     "deudas": 0,
     "ingresos_mensuales": [
       { "fuente": "Nippon Express", "importe": 1500 },
@@ -16,8 +16,8 @@
     "atletismo": { "rol": "Coordinación y entrenamientos", "horas_semana": 6 }
   },
   "personal": {
-    "energia": 55,
-    "estres": 28,
+    "energia": 58,
+    "estres": 26,
     "reputacion_construccion": 25,
     "contactos": [
       { "nombre": "Mikel (compañero de atletismo)", "relacion": "contacto personal", "nota": "primer trabajo completado: habitación pintada y grieta arreglada, cobrado 220 € en efectivo sin factura; contento con el resultado" },
@@ -50,6 +50,7 @@
     { "semana": 13, "resumen": "En los días de secado no descansó: compró los materiales que faltaban (azulejos, sanitarios, grifería) por 950 €, y siguió moviendo la voz del negocio. Le salió un nuevo lead, Elena, madre de un atleta del club, interesada en repintar su salón, todavía sin presupuesto. Entra abril: sueldo y atletismo (+1.750 €), gastos fijos (-1.100 €)." },
     { "semana": 14, "resumen": "Siguió a tope con todo: Nippon Express, máster, atletismo, un presupuesto a Elena, y encima el fin de semana de alicatado con su padre. Llegó agotado (energía 22/100): cortó mal un par de azulejos por las prisas (-40 € en material de más) y en un momento, subido a un taburete con la radial en la mano, se quedó mareado un instante. No pasó nada, pero reconoce que así es exactamente como se producen los accidentes de obra de verdad. Quedan los acabados finales para la semana que viene." },
     { "semana": 15, "resumen": "Terminó los acabados del baño (silicona, grifería, sanitarios) con su padre. Laura y David quedaron muy contentos, pagaron los 2.000 € restantes en efectivo (primer trabajo grande cerrado del todo) y le dejaron hacer fotos del resultado. Acordó con Elena repintar su salón por 180 €, con fecha dentro de un par de semanas, después de descansar." },
-    { "semana": 16, "resumen": "Se tomó el fin de semana libre de verdad, sin tocar nada del negocio, para recuperarse después de varias semanas muy exigentes. Le hizo falta." }
+    { "semana": 16, "resumen": "Se tomó el fin de semana libre de verdad, sin tocar nada del negocio, para recuperarse después de varias semanas muy exigentes. Le hizo falta." },
+    { "semana": 17, "resumen": "Decidió que todavía no es el momento de darse de alta: quiere más colchón de ahorro antes de dar el salto. Fijó su propia estrategia: el día que se dé de alta como autónomo, deja Nippon Express (todavía no ha pasado nada de esto, solo es el plan). Semana tranquila, sin trabajos nuevos, recuperando ritmo. Entra mayo: sueldo y atletismo (+1.750 €), gastos fijos (-1.100 €)." }
   ]
 }
