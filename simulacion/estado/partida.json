@@ -1,7 +1,7 @@
 {
-  "calendario": { "fecha_simulada": "2027-10-11", "semana_numero": 41 },
+  "calendario": { "fecha_simulada": "2027-12-27", "semana_numero": 52 },
   "economia": {
-    "dinero_disponible": 10040,
+    "dinero_disponible": 10400,
     "deudas": 0,
     "ingresos_mensuales": [
       { "fuente": "Coordinación atletismo", "importe": 250 }
@@ -20,9 +20,9 @@
     "atletismo": { "rol": "Coordinación y entrenamientos", "horas_semana": 6 }
   },
   "personal": {
-    "energia": 29,
-    "estres": 28,
-    "reputacion_construccion": 61,
+    "energia": 24,
+    "estres": 34,
+    "reputacion_construccion": 78,
     "contactos": [
       { "nombre": "Mikel (compañero de atletismo)", "relacion": "contacto personal", "nota": "primer trabajo completado: habitación pintada y grieta arreglada, cobrado 220 € en efectivo sin factura; contento con el resultado" },
       { "nombre": "Su padre", "relacion": "familia, ex-albañil", "nota": "ayudó con Berta y con el piso de Puig durante la semana fuerte de julio; sigue dispuesto a seguir echando una mano" },
@@ -39,13 +39,16 @@
       { "nombre": "Miguel (coordinador del patronato de atletismo)", "relacion": "cliente institucional, trabajo completado", "nota": "favor de dos días (pintura/arreglos en una sala del patronato), sin relación ya con el tema del paro. Al ser una entidad, le pidieron factura: 200 € + IVA = 242 €, pagados por transferencia (su primer cobro que no es en efectivo). 42 € más de IVA pendiente de liquidar." },
       { "nombre": "Sr. Puig (local comercial)", "relacion": "cliente, trabajo completado", "nota": "local comercial terminado antes de lo previsto, gracias a tener ya tiempo completo libre. Cobrados 450 €, menos 40 € de material." },
       { "nombre": "Sonia (referida del patronato)", "relacion": "cliente, trabajo completado", "nota": "habitación y pasillo repintados sin problemas. Cobrados 220 €, menos 20 € de material." },
-      { "nombre": "Gestoría (sin nombre concretado)", "relacion": "proveedor de servicios", "nota": "contratada por 50 €/mes para llevar las declaraciones trimestrales (IVA, IRPF) y la contabilidad básica. Con ella, liquidó el IVA pendiente del tercer trimestre (105 €) y un pequeño pago fraccionado de IRPF (80 €) por los meses que lleva de alta." }
+      { "nombre": "Gestoría (sin nombre concretado)", "relacion": "proveedor de servicios", "nota": "contratada por 50 €/mes para llevar las declaraciones trimestrales (IVA, IRPF) y la contabilidad básica. Con ella, liquidó el IVA pendiente del tercer trimestre (105 €) y un pequeño pago fraccionado de IRPF (80 €) por los meses que lleva de alta." },
+      { "nombre": "Marta (cliente de portal, cocina)", "relacion": "cliente, trabajo completado tras disputa", "nota": "no quedó conforme con un rincón del acabado de su cocina y retrasó el pago. Lo arregló gratis para no perder la relación; cobró 400 € de los 450 € presupuestados tras la negociación." },
+      { "nombre": "Óptica Vilar (negocio local)", "relacion": "cliente de negocio", "nota": "repintó la óptica entera (sala de espera y trastienda) fuera de horario comercial para no afectar las ventas. Cobrados 650 €, su primer cliente de negocio propiamente dicho, no un particular." },
+      { "nombre": "Sr. Puig (cuarto inmueble)", "relacion": "cliente recurrente", "nota": "un cuarto trabajo para Puig en el último trimestre del año (500 €); ya es, con diferencia, su cliente más repetido." }
     ],
     "formacion": [
       "Grado en Relaciones Laborales y Recursos Humanos",
       "Máster en Prevención de Riesgos Laborales (finalizado, aprobado)"
     ],
-    "conocimiento_construccion": "ya dado de alta como autónomo (modelo 036/037 y RETA, con tarifa plana); ha emitido su primera factura de verdad con IVA, y entiende que el dinero del IVA cobrado no es suyo hasta que lo liquide con Hacienda. Sigue con trabajos informales anteriores que no va a poder regularizar retroactivamente. Desde el 15 de septiembre ya no tiene sueldo fijo: todo lo que entre depende del negocio. Con el máster ya terminado y aprobado, tiene toda su formación cerrada y tiempo completo real."
+    "conocimiento_construccion": "ya dado de alta como autónomo, con gestoría propia, formación cerrada (grado y máster) y tiempo completo real. Tras el empujón de captación de octubre-diciembre ha completado unos ocho trabajos más, incluido su primer cliente de negocio (una óptica) y un cuarto encargo de Puig, y ha aprendido a gestionar una disputa real con un cliente sin perder la relación. También ha notado, por primera vez, que la demanda empieza a superar lo que puede sacar solo con su padre."
   },
   "empresa": {
     "estado": "activa",
@@ -56,7 +59,11 @@
       { "cliente": "Vecino de Puig (cocina)", "estado": "completado", "mes": "agosto 2027" },
       { "cliente": "Miguel (patronato de atletismo)", "estado": "completado", "mes": "agosto 2027" },
       { "cliente": "Sr. Puig (local comercial)", "estado": "completado", "mes": "septiembre 2027" },
-      { "cliente": "Sonia (referida del patronato)", "estado": "completado", "mes": "septiembre 2027" }
+      { "cliente": "Sonia (referida del patronato)", "estado": "completado", "mes": "septiembre 2027" },
+      { "cliente": "Marta (cocina, portal)", "estado": "completado", "mes": "octubre 2027" },
+      { "cliente": "Sr. Puig (cuarto inmueble)", "estado": "completado", "mes": "noviembre 2027" },
+      { "cliente": "Óptica Vilar", "estado": "completado", "mes": "noviembre 2027" },
+      { "cliente": "Varios (referidos pequeños)", "estado": "completado", "mes": "octubre-diciembre 2027" }
     ],
     "empleados": [],
     "cuentas": { "caja": 0, "deudas": 0 }
@@ -101,6 +108,10 @@
     { "semana": 37, "resumen": "Último tramo en Nippon Express: cerró bien la salida, dejando el equipo organizado, y en paralelo cerró presupuesto con Puig para el local comercial (450 €) y con Sonia, referida del patronato, para repintar una habitación y un pasillo (220 €), ambos para octubre. El 15 de septiembre, tal y como había decidido, dejó Nippon Express de verdad: el sueldo sale de sus ingresos mensuales, sus horas libres suben a 42 a la semana, y cobra el pago único del paro (2.280 €) que había confirmado. Primera vez en toda la partida sin sueldo fijo: todo depende ya del negocio. El máster termina en dos semanas." },
     { "semana": 38, "resumen": "Con tiempo completo real por primera vez (ya sin Nippon Express), hizo el local comercial de Puig (450 €) y la casa de Sonia (220 €) antes de lo previsto, sin agobios, priorizando estudiar para los exámenes del máster." },
     { "semana": 39, "resumen": "Aprobó el máster en Prevención de Riesgos Laborales. Al llegar la fecha de fin (30 de septiembre), sus horas del máster se liberaron solas: horas_libres_semana sube a 48. Entra octubre: ya sin sueldo de Nippon Express, solo entra la coordinación de atletismo (+250 €) y salen los gastos fijos (-1.220 €) — primer mes con déficit si no factura, cubierto de sobra por lo ahorrado." },
-    { "semana": 40, "resumen": "Organizó el negocio antes de lanzarse a fondo: contrató una gestoría (50 €/mes, ahora dentro de gastos_mensuales, que sube a 1.270 €) que liquidó el IVA pendiente del tercer trimestre (105 €) y un pequeño pago fraccionado de IRPF (80 €). Asume que octubre puede cerrar en pérdidas si el negocio no factura lo suficiente para cubrir los gastos fijos sin el sueldo de Nippon Express; a partir de aquí, enfoque total en captar clientes." }
+    { "semana": 40, "resumen": "Organizó el negocio antes de lanzarse a fondo: contrató una gestoría (50 €/mes, ahora dentro de gastos_mensuales, que sube a 1.270 €) que liquidó el IVA pendiente del tercer trimestre (105 €) y un pequeño pago fraccionado de IRPF (80 €). Asume que octubre puede cerrar en pérdidas si el negocio no factura lo suficiente para cubrir los gastos fijos sin el sueldo de Nippon Express; a partir de aquí, enfoque total en captar clientes." },
+    { "semana": 42, "resumen": "Con el objetivo de un trabajo por semana hasta fin de año, arrancó fuerte: un repintado por referido de Sonia (220 €) y una terraza pequeña por un lead de portal (380 €). Entra noviembre: atletismo (+250 €) y gastos fijos (-1.270 €), primer mes real sin red de seguridad del sueldo." },
+    { "semana": 44, "resumen": "Marta, una clienta de portal, no quedó conforme con un rincón del acabado de su cocina y retrasó el pago de los 450 € presupuestados. Lo negoció: arregló el detalle gratis para no perder la relación y cobró 400 €. Primera disputa real con un cliente desconocido, resuelta sin perderlo." },
+    { "semana": 47, "resumen": "Consiguió su primer cliente de negocio: repintó la óptica Vilar entera, fuera de horario comercial (650 €). Puig le dio un cuarto encargo (500 €), ya claramente su cliente más repetido. Empezó a notar que la demanda supera lo que puede sacar solo con su padre: algunas semanas ha tenido que retrasar o rechazar trabajo por falta de manos." },
+    { "semana": 50, "resumen": "Varios referidos pequeños completados en las últimas semanas del año. Entra diciembre: atletismo (+250 €) y gastos fijos (-1.270 €). Cierra el año con el objetivo de un trabajo semanal cumplido casi del todo (unos ocho trabajos en el trimestre), reputación en 78, pero con la energía otra vez baja por el ritmo sostenido, y una pregunta de fondo sin resolver: si sigue así, necesita contratar o colaborar con alguien de forma regular." }
   ]
 }
