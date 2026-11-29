@@ -1,5 +1,5 @@
 {
-  "calendario": { "fecha_simulada": "2027-02-15", "semana_numero": 7 },
+  "calendario": { "fecha_simulada": "2027-02-22", "semana_numero": 8 },
   "economia": {
     "dinero_disponible": 4805,
     "deudas": 0,
@@ -16,18 +16,20 @@
     "atletismo": { "rol": "Coordinación y entrenamientos", "horas_semana": 6 }
   },
   "personal": {
-    "energia": 52,
-    "estres": 31,
-    "reputacion_construccion": 3,
+    "energia": 50,
+    "estres": 33,
+    "reputacion_construccion": 6,
     "contactos": [
       { "nombre": "Mikel (compañero de atletismo)", "relacion": "contacto personal", "nota": "primer trabajo completado: habitación pintada y grieta arreglada, cobrado 220 € en efectivo sin factura; contento con el resultado" },
-      { "nombre": "Su padre", "relacion": "familia, ex-albañil", "nota": "le ayudó con el primer trabajo de verdad; sabe de oficio (enlucido, pintura, cálculo de material) y se ha ofrecido a seguir echándole una mano" }
+      { "nombre": "Su padre", "relacion": "familia, ex-albañil", "nota": "le ayudó con el primer trabajo de verdad; sabe de oficio (enlucido, pintura, cálculo de material) y se ha ofrecido a seguir echándole una mano" },
+      { "nombre": "Iñigo (amigo de Mikel)", "relacion": "lead pequeño", "nota": "le han hablado bien de Raghib; quiere arreglar una puerta que no cierra bien y repintar un pasillo pequeño" },
+      { "nombre": "Cliente de Habitissimo (desconocido)", "relacion": "lead grande, sin relación personal", "nota": "contactó por el portal pidiendo presupuesto para una reforma completa de baño; es un desconocido, no un favor entre conocidos, y el trabajo es demasiado grande para seguir haciéndolo todo en negro sin que el riesgo cambie de escala" }
     ],
     "formacion": [
       "Grado en Relaciones Laborales y Recursos Humanos",
       "Máster en Prevención de Riesgos Laborales (en curso)"
     ],
-    "conocimiento_construccion": "incipiente: ha completado su primer trabajo real (pintura y arreglo de grieta) con su padre guiándole en el enlucido y el cálculo de material; empieza a distinguir lo que sabe de lo que todavía no"
+    "conocimiento_construccion": "incipiente: ha completado su primer trabajo real con la ayuda de su padre, y al moverse por portales como Habitissimo nota que los profesionales con reseñas y alta llegan a trabajos más grandes de los que él puede permitirse tocar estando sin ningún alta"
   },
   "empresa": null,
   "historial_eventos": [
@@ -36,6 +38,7 @@
     { "semana": 3, "resumen": "Calculó la inversión inicial que necesitaría (herramienta básica y furgoneta de segunda mano) y repasó cómo podría pagarla: ahorros propios, un préstamo ICO de nueva creación, o pedírselo a algún familiar. No ha gastado nada todavía." },
     { "semana": 4, "resumen": "Empezó a preguntar en su entorno por trabajos pendientes. Mikel, un compañero de atletismo, tiene una habitación por pintar y una grieta que arreglar, y han hablado de palabra de hacerlo en efectivo y sin factura, sin que Raghib tenga ningún alta todavía (ni autónomo, ni IAE, ni RETA). Han quedado en cerrar precio y fecha la semana que viene." },
     { "semana": 5, "resumen": "Visitó la habitación de Mikel: es algo más grande de lo que esperaba y la grieta es solo cosmética (enlucido, no estructural). Cerró precio en 220 € y compró ya pintura, masilla y cinta por su cuenta (-50 €) para empezar la semana que viene; la pared parece bastante absorbente, así que no está del todo seguro de que la pintura calculada vaya a llegar para dos manos completas." },
-    { "semana": 6, "resumen": "Hizo el trabajo en un fin de semana con su padre, que fue albañil: le enseñó a reparar bien la grieta (enlucido) y, cuando la pintura calculada se quedó corta por lo absorbente que era la pared, su padre supo calcular justo cuánto más necesitaban para no desperdiciar (+15 € en un bote adicional). Mikel quedó satisfecho y pagó 220 € en efectivo. Su padre se ha ofrecido a seguir ayudándole en próximos trabajos." }
+    { "semana": 6, "resumen": "Hizo el trabajo en un fin de semana con su padre, que fue albañil: le enseñó a reparar bien la grieta (enlucido) y, cuando la pintura calculada se quedó corta por lo absorbente que era la pared, su padre supo calcular justo cuánto más necesitaban para no desperdiciar (+15 € en un bote adicional). Mikel quedó satisfecho y pagó 220 € en efectivo. Su padre se ha ofrecido a seguir ayudándole en próximos trabajos." },
+    { "semana": 7, "resumen": "Movió la voz del trabajo hecho entre su entorno cercano, en redes sociales y en portales como Habitissimo. Le salieron dos leads: Iñigo (amigo de Mikel), un trabajo pequeño de confianza, y un desconocido del portal pidiendo presupuesto para una reforma completa de baño, un trabajo bastante más grande y con un desconocido de por medio, no un favor entre conocidos. También notó que en los portales los profesionales con reseñas y alta llegan a trabajos que a él, sin ningún alta, le resultaría más arriesgado tocar." }
   ]
 }
