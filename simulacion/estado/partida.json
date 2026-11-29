@@ -1,5 +1,5 @@
 {
-  "calendario": { "fecha_simulada": "2027-01-04", "semana_numero": 1 },
+  "calendario": { "fecha_simulada": "2027-01-11", "semana_numero": 2 },
   "economia": {
     "dinero_disponible": 4000,
     "deudas": 0,
@@ -16,16 +16,18 @@
     "atletismo": { "rol": "Coordinación y entrenamientos", "horas_semana": 6 }
   },
   "personal": {
-    "energia": 70,
-    "estres": 30,
+    "energia": 68,
+    "estres": 32,
     "reputacion_construccion": 0,
     "contactos": [],
     "formacion": [
       "Grado en Relaciones Laborales y Recursos Humanos",
       "Máster en Prevención de Riesgos Laborales (en curso)"
     ],
-    "conocimiento_construccion": "nulo"
+    "conocimiento_construccion": "básico (ha investigado la competencia local)"
   },
   "empresa": null,
-  "historial_eventos": []
+  "historial_eventos": [
+    { "semana": 1, "resumen": "Dedicó sus horas libres a mirar reformistas y constructoras de su zona en Instagram y Google: hay más competencia de la que esperaba (varias cuadrillas y un par de empresas medianas) en un radio de 15-20 km." }
+  ]
 }
