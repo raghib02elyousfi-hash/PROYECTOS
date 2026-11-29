@@ -1,5 +1,5 @@
 {
-  "calendario": { "fecha_simulada": "2027-08-16", "semana_numero": 33 },
+  "calendario": { "fecha_simulada": "2027-08-23", "semana_numero": 34 },
   "economia": {
     "dinero_disponible": 7825,
     "deudas": 0,
@@ -22,13 +22,13 @@
   },
   "tiempo": {
     "horas_libres_semana": 10,
-    "trabajo": { "empresa": "Nippon Express", "puesto": "Team leader", "horas_semana": 40, "estado": "activo" },
+    "trabajo": { "empresa": "Nippon Express", "puesto": "Team leader", "horas_semana": 40, "estado": "activo", "aviso_dado": true, "fecha_fin_prevista": "2027-09-15", "plan_tras_dejarlo": "6h/día al negocio y 2-3h/día al máster hasta que termine en octubre; al llegar fecha_fin_prevista, horas_libres_semana sube a unas 42 y gastos pierden el sueldo de Nippon Express" },
     "master": { "nombre": "Máster en Prevención de Riesgos Laborales", "fecha_fin": "2027-09-30", "horas_semana": 6 },
     "atletismo": { "rol": "Coordinación y entrenamientos", "horas_semana": 6 }
   },
   "personal": {
-    "energia": 14,
-    "estres": 33,
+    "energia": 20,
+    "estres": 30,
     "reputacion_construccion": 50,
     "contactos": [
       { "nombre": "Mikel (compañero de atletismo)", "relacion": "contacto personal", "nota": "primer trabajo completado: habitación pintada y grieta arreglada, cobrado 220 € en efectivo sin factura; contento con el resultado" },
@@ -95,6 +95,7 @@
     { "semana": 29, "resumen": "Decisión grande: dejará Nippon Express en septiembre (todavía no ha pasado, es su plan). Se dio de alta como autónomo (modelo 036/037 y RETA, tarifa plana, +80 €/mes de cuota) aprovechando un trabajo de dos días que le ofreció su amigo Dani como favor para poder facturarlo: su primera factura real, 300 € + IVA = 363 €, de los cuales 63 € son IVA que debe a Hacienda. Al investigar cómo compatibilizar esto con el paro, descubrió un problema serio: una baja voluntaria en Nippon Express normalmente NO da derecho a la prestación por desempleo en España, salvo excepciones concretas que no son su caso. Tiene que decidir cómo ajustar el plan con esta información." },
     { "semana": 30, "resumen": "Descartado el plan de Miguel (alta y baja de dos días, que no le habría dado derecho a nada y además era arriesgado), confirmó algo real de su pasado: tiene un derecho a paro suspendido, no agotado, de un trabajo anterior a Nippon Express, reactivable al dejar Nippon Express. Al ser autónomo, puede capitalizarlo en pago único: 3 meses de derecho, unos 2.280 € de golpe, que cobrará en septiembre cuando formalice la baja de verdad, no antes. Entra agosto: sueldo y atletismo (+1.750 €), gastos fijos (-1.220 €)." },
     { "semana": 31, "resumen": "Cerró el segundo piso de Puig (600 €, sin incidentes esta vez) y la cocina de su vecino (350 €, con más grasa acumulada de la esperada en las paredes pero sin coste extra)." },
-    { "semana": 32, "resumen": "Hizo el favor de dos días a Miguel en el patronato de atletismo, ya sin relación con el paro: al ser una entidad le pidieron factura (200 € + IVA = 242 €, pagado por transferencia, su primer cobro no en efectivo). Entre los tres trabajos de agosto, terminó la quincena con energía muy baja (14/100) — tercera vez que llena un periodo de descanso o agenda floja con trabajo sin parar." }
+    { "semana": 32, "resumen": "Hizo el favor de dos días a Miguel en el patronato de atletismo, ya sin relación con el paro: al ser una entidad le pidieron factura (200 € + IVA = 242 €, pagado por transferencia, su primer cobro no en efectivo). Entre los tres trabajos de agosto, terminó la quincena con energía muy baja (14/100) — tercera vez que llena un periodo de descanso o agenda floja con trabajo sin parar." },
+    { "semana": 33, "resumen": "Dio el aviso formal en Nippon Express: deja el trabajo, con fecha prevista de fin el 15 de septiembre (un mes de preaviso). Hasta octubre, mientras termina el máster (exámenes incluidos), repartirá el día entre 6 horas al negocio y 2-3 horas al máster. Nada cambia todavía en su empleo ni en sus horas libres: sigue trabajando en Nippon Express hasta esa fecha." }
   ]
 }
