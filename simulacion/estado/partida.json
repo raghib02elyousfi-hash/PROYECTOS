@@ -1,5 +1,5 @@
 {
-  "calendario": { "fecha_simulada": "2027-03-08", "semana_numero": 10 },
+  "calendario": { "fecha_simulada": "2027-03-15", "semana_numero": 11 },
   "economia": {
     "dinero_disponible": 5845,
     "deudas": 0,
@@ -16,20 +16,21 @@
     "atletismo": { "rol": "Coordinación y entrenamientos", "horas_semana": 6 }
   },
   "personal": {
-    "energia": 45,
-    "estres": 38,
+    "energia": 44,
+    "estres": 36,
     "reputacion_construccion": 8,
     "contactos": [
       { "nombre": "Mikel (compañero de atletismo)", "relacion": "contacto personal", "nota": "primer trabajo completado: habitación pintada y grieta arreglada, cobrado 220 € en efectivo sin factura; contento con el resultado" },
-      { "nombre": "Su padre", "relacion": "familia, ex-albañil", "nota": "le ayudó con el primer trabajo de verdad; sabe de oficio (enlucido, pintura, cálculo de material), tiene nociones básicas de fontanería pero no es su especialidad, y se ha ofrecido a seguir echándole una mano" },
+      { "nombre": "Su padre", "relacion": "familia, ex-albañil", "nota": "le ayudó con el primer trabajo de verdad; sabe de oficio (enlucido, pintura, cálculo de material), tiene nociones básicas de fontanería pero no es su especialidad; se encargará con Raghib del alicatado y los acabados del baño de Laura y David" },
       { "nombre": "Iñigo (amigo de Mikel)", "relacion": "contacto personal", "nota": "trabajo completado en solitario (puerta ajustada y pasillo repintado), cobrado 90 € en efectivo sin factura; contento, aunque la puerta le costó dos intentos" },
-      { "nombre": "Laura y David (cliente de Habitissimo)", "relacion": "cliente nuevo, sin relación personal previa", "nota": "pareja joven con presupuesto ajustado; habían recibido presupuestos de 5.000-6.000 € de profesionales dados de alta. Raghib fue transparente: les contó que no tiene alta todavía y que lleva solo dos trabajos pequeños hechos. Aceptaron sus condiciones: reforma completa del baño por 2.300 € en efectivo, sin factura, sin garantía formal, entendiendo el riesgo. Han adelantado 300 € para materiales; empieza en unas semanas, cuando tenga todo organizado." }
+      { "nombre": "Laura y David (cliente de Habitissimo)", "relacion": "cliente nuevo, sin relación personal previa", "nota": "pareja joven con presupuesto ajustado; aceptaron la reforma completa del baño por 2.300 € en efectivo, sin factura, sin garantía formal. Adelantaron 300 € para materiales. Empieza en unas semanas." },
+      { "nombre": "Carlos (fontanero autónomo)", "relacion": "subcontratista", "nota": "contratado para la parte de tuberías y conexiones del baño de Laura y David, por 500 €, a pagar cuando termine su parte. Él sí está dado de alta y facturará lo suyo por su cuenta; le sorprendió un poco que Raghib no tenga alta, pero no le dio mayor importancia." }
     ],
     "formacion": [
       "Grado en Relaciones Laborales y Recursos Humanos",
       "Máster en Prevención de Riesgos Laborales (en curso)"
     ],
-    "conocimiento_construccion": "incipiente: pintura y enlucido básico con algo de práctica real, pero NINGUNA experiencia en fontanería ni en alicatado, justo lo que exige una reforma de baño completa; se ha comprometido con Laura y David sin tener resuelto cómo va a cubrir esa parte técnica"
+    "conocimiento_construccion": "incipiente: pintura y enlucido básico con algo de práctica real; ha aprendido a reconocer sus límites y delegar en un profesional (fontanería) en vez de improvisar en algo con riesgo real de fuga de agua; sigue sin experiencia propia en alicatado, que hará con su padre"
   },
   "empresa": null,
   "historial_eventos": [
@@ -41,6 +42,7 @@
     { "semana": 6, "resumen": "Hizo el trabajo en un fin de semana con su padre, que fue albañil: le enseñó a reparar bien la grieta (enlucido) y, cuando la pintura calculada se quedó corta por lo absorbente que era la pared, su padre supo calcular justo cuánto más necesitaban para no desperdiciar (+15 € en un bote adicional). Mikel quedó satisfecho y pagó 220 € en efectivo. Su padre se ha ofrecido a seguir ayudándole en próximos trabajos." },
     { "semana": 7, "resumen": "Movió la voz del trabajo hecho entre su entorno cercano, en redes sociales y en portales como Habitissimo. Le salieron dos leads: Iñigo (amigo de Mikel), un trabajo pequeño de confianza, y un desconocido del portal pidiendo presupuesto para una reforma completa de baño, un trabajo bastante más grande y con un desconocido de por medio, no un favor entre conocidos. También notó que en los portales los profesionales con reseñas y alta llegan a trabajos que a él, sin ningún alta, le resultaría más arriesgado tocar." },
     { "semana": 8, "resumen": "Aceptó e hizo el trabajo de Iñigo él solo (sin su padre esta vez): ajustar una puerta y repintar un pasillo. La puerta no quedó bien a la primera y tuvo que repasarla una segunda vez, pero acabó funcionando. Cobró 90 € en efectivo. El lead grande del baño por Habitissimo sigue sin resolver; el cliente ha vuelto a preguntar si sigue interesado." },
-    { "semana": 9, "resumen": "Habló con los clientes del baño (Laura y David) y fue transparente: sin alta todavía, solo dos trabajos pequeños de experiencia. Ellos, con presupuestos de 5.000-6.000 € de profesionales encima de la mesa, aceptaron sus condiciones: 2.300 € en efectivo, sin factura ni garantía formal, adelantando 300 € para materiales (+300 €). Se comprometió sin tener resuelto cómo cubrir la parte de fontanería y alicatado, en las que no tiene ninguna experiencia." }
+    { "semana": 9, "resumen": "Habló con los clientes del baño (Laura y David) y fue transparente: sin alta todavía, solo dos trabajos pequeños de experiencia. Ellos, con presupuestos de 5.000-6.000 € de profesionales encima de la mesa, aceptaron sus condiciones: 2.300 € en efectivo, sin factura ni garantía formal, adelantando 300 € para materiales (+300 €). Se comprometió sin tener resuelto cómo cubrir la parte de fontanería y alicatado, en las que no tiene ninguna experiencia." },
+    { "semana": 10, "resumen": "Decidió no arriesgar la parte de fontanería: contrató a Carlos, un fontanero autónomo, por 500 € para las tuberías y conexiones del baño de Laura y David, a pagar cuando termine. Él mismo, con su padre, se encargará del alicatado y los acabados. Carlos, que sí está dado de alta, se sorprendió un poco de que Raghib no lo esté, pero siguió adelante." }
   ]
 }
