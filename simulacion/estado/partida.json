@@ -1,7 +1,7 @@
 {
-  "calendario": { "fecha_simulada": "2028-01-03", "semana_numero": 53 },
+  "calendario": { "fecha_simulada": "2028-02-14", "semana_numero": 59 },
   "economia": {
-    "dinero_disponible": 9380,
+    "dinero_disponible": 10440,
     "deudas": 0,
     "ingresos_mensuales": [
       { "fuente": "Coordinación atletismo", "importe": 250 }
@@ -20,9 +20,9 @@
     "atletismo": { "rol": "Coordinación y entrenamientos", "horas_semana": 6 }
   },
   "personal": {
-    "energia": 26,
-    "estres": 33,
-    "reputacion_construccion": 78,
+    "energia": 22,
+    "estres": 38,
+    "reputacion_construccion": 88,
     "contactos": [
       { "nombre": "Mikel (compañero de atletismo)", "relacion": "contacto personal", "nota": "primer trabajo completado: habitación pintada y grieta arreglada, cobrado 220 € en efectivo sin factura; contento con el resultado" },
       { "nombre": "Su padre", "relacion": "familia, ex-albañil", "nota": "ayudó con Berta y con el piso de Puig durante la semana fuerte de julio; sigue dispuesto a seguir echando una mano" },
@@ -41,15 +41,16 @@
       { "nombre": "Sonia (referida del patronato)", "relacion": "cliente, trabajo completado", "nota": "habitación y pasillo repintados sin problemas. Cobrados 220 €, menos 20 € de material." },
       { "nombre": "Gestoría (sin nombre concretado)", "relacion": "proveedor de servicios", "nota": "contratada por 50 €/mes para llevar las declaraciones trimestrales (IVA, IRPF) y la contabilidad básica. Con ella, liquidó el IVA pendiente del tercer trimestre (105 €) y un pequeño pago fraccionado de IRPF (80 €) por los meses que lleva de alta." },
       { "nombre": "Marta (cliente de portal, cocina)", "relacion": "cliente, trabajo completado tras disputa", "nota": "no quedó conforme con un rincón del acabado de su cocina y retrasó el pago. Lo arregló gratis para no perder la relación; cobró 400 € de los 450 € presupuestados tras la negociación." },
-      { "nombre": "Óptica Vilar (negocio local)", "relacion": "cliente de negocio", "nota": "repintó la óptica entera (sala de espera y trastienda) fuera de horario comercial para no afectar las ventas. Cobrados 650 €, su primer cliente de negocio propiamente dicho, no un particular." },
-      { "nombre": "Sr. Puig (cuarto inmueble)", "relacion": "cliente recurrente", "nota": "un cuarto trabajo para Puig en el último trimestre del año (500 €); ya es, con diferencia, su cliente más repetido." },
-      { "nombre": "Toni (amigo)", "relacion": "colaborador informal, sin alta", "nota": "ayudará en obras de forma regular a cambio de pago en efectivo, sin dar de alta ni como empleado ni como autónomo colaborador. Resuelve el problema de manos, pero es un riesgo distinto al de los primeros trabajos de Raghib en negro: ahora es su empresa la que estaría empleando a alguien sin declararlo, con exposición a sanción de la Inspección de Trabajo y, sobre todo, sin ninguna cobertura si Toni se lesiona en una obra." }
+      { "nombre": "Óptica Vilar (negocio local)", "relacion": "cliente de negocio", "nota": "repintó la óptica entera (sala de espera y trastienda) fuera de horario comercial para no afectar las ventas. Cobrados 650 €, su primer cliente de negocio propiamente dicho, no un particular. Le ha referido a otro negocio para enero/febrero (700 €)." },
+      { "nombre": "Sr. Puig (cuarto y quinto inmueble)", "relacion": "cliente recurrente", "nota": "cuarto trabajo en el último trimestre de 2027 (500 €) y un quinto en enero de 2028 (550 €); ya es, con diferencia, su cliente más repetido." },
+      { "nombre": "Negocio referido por Óptica Vilar", "relacion": "cliente de negocio", "nota": "repintado de oficina referido por Óptica Vilar; cobrados 700 €." },
+      { "nombre": "Toni (amigo)", "relacion": "colaborador informal, sin alta", "nota": "ha ayudado en varios trabajos de enero-febrero (unos 400 € pagados en efectivo en total). Se hizo un corte leve en una obra con una herramienta; no fue grave, pero fue el primer susto real de lo que se habló al empezar esta colaboración: sin alta, sin cobertura ninguna si pasa algo de verdad." }
     ],
     "formacion": [
       "Grado en Relaciones Laborales y Recursos Humanos",
       "Máster en Prevención de Riesgos Laborales (finalizado, aprobado)"
     ],
-    "conocimiento_construccion": "ya dado de alta como autónomo, con gestoría propia, formación cerrada (grado y máster) y tiempo completo real. Tras el empujón de captación de octubre-diciembre ha completado unos ocho trabajos más, incluido su primer cliente de negocio (una óptica) y un cuarto encargo de Puig, y ha aprendido a gestionar una disputa real con un cliente sin perder la relación. También ha notado, por primera vez, que la demanda empieza a superar lo que puede sacar solo con su padre."
+    "conocimiento_construccion": "ya dado de alta como autónomo, con gestoría propia, formación cerrada (grado y máster) y tiempo completo real. Con la ayuda de Toni ha podido meterse en una reforma pequeña de cocina sin subcontratar nada, y sigue sumando clientes de negocio por referencia. El corte leve que tuvo Toni en una obra le confirmó en carne propia el riesgo del que ya era consciente al empezar esa colaboración sin alta."
   },
   "empresa": {
     "estado": "activa",
@@ -64,7 +65,10 @@
       { "cliente": "Marta (cocina, portal)", "estado": "completado", "mes": "octubre 2027" },
       { "cliente": "Sr. Puig (cuarto inmueble)", "estado": "completado", "mes": "noviembre 2027" },
       { "cliente": "Óptica Vilar", "estado": "completado", "mes": "noviembre 2027" },
-      { "cliente": "Varios (referidos pequeños)", "estado": "completado", "mes": "octubre-diciembre 2027" }
+      { "cliente": "Varios (referidos pequeños)", "estado": "completado", "mes": "octubre-diciembre 2027" },
+      { "cliente": "Sr. Puig (quinto inmueble)", "estado": "completado", "mes": "enero 2028" },
+      { "cliente": "Reforma pequeña de cocina (con Toni)", "estado": "completado", "mes": "enero 2028" },
+      { "cliente": "Negocio referido por Óptica Vilar", "estado": "completado", "mes": "febrero 2028" }
     ],
     "empleados": [],
     "cuentas": { "caja": 0, "deudas": 0 }
@@ -114,6 +118,9 @@
     { "semana": 44, "resumen": "Marta, una clienta de portal, no quedó conforme con un rincón del acabado de su cocina y retrasó el pago de los 450 € presupuestados. Lo negoció: arregló el detalle gratis para no perder la relación y cobró 400 €. Primera disputa real con un cliente desconocido, resuelta sin perderlo." },
     { "semana": 47, "resumen": "Consiguió su primer cliente de negocio: repintó la óptica Vilar entera, fuera de horario comercial (650 €). Puig le dio un cuarto encargo (500 €), ya claramente su cliente más repetido. Empezó a notar que la demanda supera lo que puede sacar solo con su padre: algunas semanas ha tenido que retrasar o rechazar trabajo por falta de manos." },
     { "semana": 50, "resumen": "Varios referidos pequeños completados en las últimas semanas del año. Entra diciembre: atletismo (+250 €) y gastos fijos (-1.270 €). Cierra el año con el objetivo de un trabajo semanal cumplido casi del todo (unos ocho trabajos en el trimestre), reputación en 78, pero con la energía otra vez baja por el ritmo sostenido, y una pregunta de fondo sin resolver: si sigue así, necesita contratar o colaborar con alguien de forma regular." },
-    { "semana": 52, "resumen": "Decidió resolver el problema de manos contactando con Toni, un amigo que le echará una mano en las obras a cambio de efectivo, sin darlo de alta. Resuelve la capacidad a corto plazo, pero es un riesgo distinto al de sus primeros trabajos: ahora es su empresa la que emplearía a alguien sin declarar, expuesta a sanción si lo detecta la Inspección de Trabajo, y sin ninguna cobertura real si Toni se lesiona en una obra. Entra 2028: atletismo (+250 €) y gastos fijos (-1.270 €)." }
+    { "semana": 52, "resumen": "Decidió resolver el problema de manos contactando con Toni, un amigo que le echará una mano en las obras a cambio de efectivo, sin darlo de alta. Resuelve la capacidad a corto plazo, pero es un riesgo distinto al de sus primeros trabajos: ahora es su empresa la que emplearía a alguien sin declarar, expuesta a sanción si lo detecta la Inspección de Trabajo, y sin ninguna cobertura real si Toni se lesiona en una obra. Entra 2028: atletismo (+250 €) y gastos fijos (-1.270 €)." },
+    { "semana": 54, "resumen": "Con Toni ayudando, encadenó trabajos: un quinto encargo de Puig (550 €), un referido (230 €), y se animó a meterse en una reforma pequeña de cocina (900 €, -150 € de material) sin subcontratar nada gracias a tener ayuda de verdad en obra." },
+    { "semana": 56, "resumen": "Toni se hizo un corte leve con una herramienta en una obra. No fue grave, pero fue el primer susto real de lo que ya sabían al empezar esta colaboración sin alta: sin ninguna cobertura si pasa algo de verdad." },
+    { "semana": 58, "resumen": "Más trabajos pequeños y un negocio referido por Óptica Vilar (repintado de oficina, 700 €). Entra febrero: atletismo (+250 €) y gastos fijos (-1.270 €). Toni cobrado en total unos 400 € por su ayuda en el periodo." }
   ]
 }
