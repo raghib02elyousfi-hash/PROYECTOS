@@ -1,0 +1,52 @@
+# Estado de la partida (`partida.json`)
+
+`partida.json` es la fuente de verdad de los números de la simulación. El generador del panel (`simulacion/motor/generar_dashboard.py`) lo lee, y el director de juego lo actualiza al final de cada turno. Las cifras de dinero son aproximadas y no corresponden a datos reales.
+
+## Campos de nivel superior
+
+| Campo | Tipo | Significado |
+|---|---|---|
+| `calendario` | objeto | Dónde está la partida en el tiempo. |
+| `calendario.fecha_simulada` | string `YYYY-MM-DD` | Fecha actual dentro de la simulación. |
+| `calendario.semana_numero` | entero | Número de semana de la partida, desde 1. |
+| `economia` | objeto | Situación económica del jugador. |
+| `economia.dinero_disponible` | entero (puede ser negativo) | Ahorros disponibles en euros. Un valor negativo indica que no se puede cubrir un gasto o impago; se muestra con su signo. |
+| `economia.deudas` | entero | Deudas pendientes en euros. |
+| `economia.ingresos_mensuales` | lista de `{fuente, importe}` | Ingresos recurrentes al mes: `fuente` (texto) e `importe` (euros). |
+| `economia.gastos_mensuales` | entero | Gastos fijos mensuales en euros. |
+| `tiempo` | objeto | Cómo se reparten las horas semanales. |
+| `tiempo.horas_libres_semana` | entero | Horas disponibles por semana tras trabajo, máster y atletismo. |
+| `tiempo.trabajo` | objeto | Empleo actual: `empresa`, `puesto`, `horas_semana`, `estado` (`"activo"` u otro valor acordado). Solo cambia si Raghib lo decide y lo narra. |
+| `tiempo.master` | objeto | Máster en curso: `nombre`, `fecha_fin` (`YYYY-MM-DD`, fija), `horas_semana`. Cuando `calendario.fecha_simulada` alcanza `fecha_fin`, el máster termina solo y libera sus horas. |
+| `tiempo.atletismo` | objeto | Compromiso de atletismo: `rol` (texto), `horas_semana`. Solo cambia si Raghib lo decide y lo narra. |
+| `personal` | objeto | Estado personal del jugador. |
+| `personal.energia` | entero 0–100 | Nivel de energía. |
+| `personal.estres` | entero 0–100 | Nivel de estrés. |
+| `personal.reputacion_construccion` | entero | Reputación en el sector de la construcción. Empieza en 0. |
+| `personal.contactos` | lista | Contactos conseguidos en la partida (vacía al inicio). |
+| `personal.formacion` | lista de texto | Formación previa y en curso. |
+| `personal.conocimiento_construccion` | texto | Nivel de conocimiento del sector (`"nulo"` al inicio). |
+| `empresa` | objeto o `null` | La empresa del jugador. `null` mientras no exista ninguna. Ver la forma futura más abajo. |
+| `historial_eventos` | lista | Registro cronológico de eventos narrados. Vacía al inicio. El panel muestra solo las últimas entradas. |
+
+Todas las claves de nivel superior son obligatorias: `calendario`, `economia`, `tiempo`, `personal`, `empresa`, `historial_eventos`. Si falta alguna, el generador del panel falla indicando su nombre.
+
+## Forma futura de `empresa`
+
+No se crea en la V1 (`empresa` vale `null` en el estado inicial). El generador debe soportar esta forma cuando exista:
+
+```json
+{
+  "estado": "activa",
+  "forma_legal": "autónomo",
+  "proyectos": [],
+  "empleados": [],
+  "cuentas": { "caja": 0, "deudas": 0 }
+}
+```
+
+- `estado`: `"activa"` o `"cerrada"`. Una empresa `"cerrada"` tras un fracaso no es `null`: significa que hubo una empresa y que cerró. El panel debe reflejarlo así.
+- `forma_legal`: texto, por ejemplo `"autónomo"` o `"sociedad limitada"`.
+- `proyectos`: lista de obras o encargos.
+- `empleados`: lista de personal contratado.
+- `cuentas`: `caja` (dinero de la empresa) y `deudas` (deuda de la empresa), en euros.

@@ -1,0 +1,31 @@
+{
+  "calendario": { "fecha_simulada": "2027-01-04", "semana_numero": 1 },
+  "economia": {
+    "dinero_disponible": 4000,
+    "deudas": 0,
+    "ingresos_mensuales": [
+      { "fuente": "Nippon Express", "importe": 1500 },
+      { "fuente": "Coordinación atletismo", "importe": 250 }
+    ],
+    "gastos_mensuales": 1100
+  },
+  "tiempo": {
+    "horas_libres_semana": 10,
+    "trabajo": { "empresa": "Nippon Express", "puesto": "Team leader", "horas_semana": 40, "estado": "activo" },
+    "master": { "nombre": "Máster en Prevención de Riesgos Laborales", "fecha_fin": "2027-09-30", "horas_semana": 6 },
+    "atletismo": { "rol": "Coordinación y entrenamientos", "horas_semana": 6 }
+  },
+  "personal": {
+    "energia": 70,
+    "estres": 30,
+    "reputacion_construccion": 0,
+    "contactos": [],
+    "formacion": [
+      "Grado en Relaciones Laborales y Recursos Humanos",
+      "Máster en Prevención de Riesgos Laborales (en curso)"
+    ],
+    "conocimiento_construccion": "nulo"
+  },
+  "empresa": null,
+  "historial_eventos": []
+}
