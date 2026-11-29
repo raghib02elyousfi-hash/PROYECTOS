@@ -1,7 +1,7 @@
 {
-  "calendario": { "fecha_simulada": "2027-02-01", "semana_numero": 5 },
+  "calendario": { "fecha_simulada": "2027-02-08", "semana_numero": 6 },
   "economia": {
-    "dinero_disponible": 4650,
+    "dinero_disponible": 4600,
     "deudas": 0,
     "ingresos_mensuales": [
       { "fuente": "Nippon Express", "importe": 1500 },
@@ -16,11 +16,11 @@
     "atletismo": { "rol": "Coordinación y entrenamientos", "horas_semana": 6 }
   },
   "personal": {
-    "energia": 62,
-    "estres": 36,
+    "energia": 60,
+    "estres": 35,
     "reputacion_construccion": 0,
     "contactos": [
-      { "nombre": "Mikel (compañero de atletismo)", "relacion": "contacto personal", "nota": "primer cliente potencial: quiere pintar una habitación y arreglar una grieta; acordado de palabra, en efectivo y sin factura" }
+      { "nombre": "Mikel (compañero de atletismo)", "relacion": "contacto personal", "nota": "primer trabajo cerrado: pintar una habitación y arreglar una grieta cosmética, por 220 € en efectivo sin factura; programado para la semana que viene" }
     ],
     "formacion": [
       "Grado en Relaciones Laborales y Recursos Humanos",
@@ -33,6 +33,7 @@
     { "semana": 1, "resumen": "Dedicó sus horas libres a mirar reformistas y constructoras de su zona en Instagram y Google: hay más competencia de la que esperaba (varias cuadrillas y un par de empresas medianas) en un radio de 15-20 km." },
     { "semana": 2, "resumen": "Investigó cuánto cobra la competencia por reformas pequeñas (baño, pintar una habitación) para tener una referencia de precios, y empezó a leer sobre las diferencias entre darse de alta como autónomo y constituir una sociedad limitada." },
     { "semana": 3, "resumen": "Calculó la inversión inicial que necesitaría (herramienta básica y furgoneta de segunda mano) y repasó cómo podría pagarla: ahorros propios, un préstamo ICO de nueva creación, o pedírselo a algún familiar. No ha gastado nada todavía." },
-    { "semana": 4, "resumen": "Empezó a preguntar en su entorno por trabajos pendientes. Mikel, un compañero de atletismo, tiene una habitación por pintar y una grieta que arreglar, y han hablado de palabra de hacerlo en efectivo y sin factura, sin que Raghib tenga ningún alta todavía (ni autónomo, ni IAE, ni RETA). Han quedado en cerrar precio y fecha la semana que viene." }
+    { "semana": 4, "resumen": "Empezó a preguntar en su entorno por trabajos pendientes. Mikel, un compañero de atletismo, tiene una habitación por pintar y una grieta que arreglar, y han hablado de palabra de hacerlo en efectivo y sin factura, sin que Raghib tenga ningún alta todavía (ni autónomo, ni IAE, ni RETA). Han quedado en cerrar precio y fecha la semana que viene." },
+    { "semana": 5, "resumen": "Visitó la habitación de Mikel: es algo más grande de lo que esperaba y la grieta es solo cosmética (enlucido, no estructural). Cerró precio en 220 € y compró ya pintura, masilla y cinta por su cuenta (-50 €) para empezar la semana que viene; la pared parece bastante absorbente, así que no está del todo seguro de que la pintura calculada vaya a llegar para dos manos completas." }
   ]
 }
