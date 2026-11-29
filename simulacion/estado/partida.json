@@ -1,5 +1,5 @@
 {
-  "calendario": { "fecha_simulada": "2027-01-18", "semana_numero": 3 },
+  "calendario": { "fecha_simulada": "2027-01-25", "semana_numero": 4 },
   "economia": {
     "dinero_disponible": 4000,
     "deudas": 0,
@@ -16,19 +16,20 @@
     "atletismo": { "rol": "Coordinación y entrenamientos", "horas_semana": 6 }
   },
   "personal": {
-    "energia": 66,
-    "estres": 33,
+    "energia": 64,
+    "estres": 34,
     "reputacion_construccion": 0,
     "contactos": [],
     "formacion": [
       "Grado en Relaciones Laborales y Recursos Humanos",
       "Máster en Prevención de Riesgos Laborales (en curso)"
     ],
-    "conocimiento_construccion": "básico: conoce precios orientativos de la competencia y las diferencias entre autónomo y sociedad limitada, pero no ha decidido nada ni tiene experiencia práctica"
+    "conocimiento_construccion": "básico: precios orientativos, diferencias autónomo/sociedad y ya tiene una estimación de la inversión inicial (herramienta + furgoneta), pero no ha decidido nada ni gastado nada todavía"
   },
   "empresa": null,
   "historial_eventos": [
     { "semana": 1, "resumen": "Dedicó sus horas libres a mirar reformistas y constructoras de su zona en Instagram y Google: hay más competencia de la que esperaba (varias cuadrillas y un par de empresas medianas) en un radio de 15-20 km." },
-    { "semana": 2, "resumen": "Investigó cuánto cobra la competencia por reformas pequeñas (baño, pintar una habitación) para tener una referencia de precios, y empezó a leer sobre las diferencias entre darse de alta como autónomo y constituir una sociedad limitada." }
+    { "semana": 2, "resumen": "Investigó cuánto cobra la competencia por reformas pequeñas (baño, pintar una habitación) para tener una referencia de precios, y empezó a leer sobre las diferencias entre darse de alta como autónomo y constituir una sociedad limitada." },
+    { "semana": 3, "resumen": "Calculó la inversión inicial que necesitaría (herramienta básica y furgoneta de segunda mano) y repasó cómo podría pagarla: ahorros propios, un préstamo ICO de nueva creación, o pedírselo a algún familiar. No ha gastado nada todavía." }
   ]
 }
