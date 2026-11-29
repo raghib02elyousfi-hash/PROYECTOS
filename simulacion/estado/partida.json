@@ -1,14 +1,14 @@
 {
-  "calendario": { "fecha_simulada": "2027-08-02", "semana_numero": 31 },
+  "calendario": { "fecha_simulada": "2027-08-16", "semana_numero": 33 },
   "economia": {
-    "dinero_disponible": 6763,
+    "dinero_disponible": 7825,
     "deudas": 0,
     "ingresos_mensuales": [
       { "fuente": "Nippon Express", "importe": 1500 },
       { "fuente": "Coordinación atletismo", "importe": 250 }
     ],
     "gastos_mensuales": 1220,
-    "iva_pendiente_hacienda": 63,
+    "iva_pendiente_hacienda": 105,
     "pago_unico_paro_pendiente": {
       "importe": 2280,
       "meses_derecho": 3,
@@ -27,9 +27,9 @@
     "atletismo": { "rol": "Coordinación y entrenamientos", "horas_semana": 6 }
   },
   "personal": {
-    "energia": 22,
-    "estres": 29,
-    "reputacion_construccion": 42,
+    "energia": 14,
+    "estres": 33,
+    "reputacion_construccion": 50,
     "contactos": [
       { "nombre": "Mikel (compañero de atletismo)", "relacion": "contacto personal", "nota": "primer trabajo completado: habitación pintada y grieta arreglada, cobrado 220 € en efectivo sin factura; contento con el resultado" },
       { "nombre": "Su padre", "relacion": "familia, ex-albañil", "nota": "ayudó con Berta y con el piso de Puig durante la semana fuerte de julio; sigue dispuesto a seguir echando una mano" },
@@ -38,11 +38,12 @@
       { "nombre": "Carlos (fontanero autónomo)", "relacion": "subcontratista", "nota": "terminó su parte: encontró una tubería vieja corroída detrás de la pared que no estaba prevista y hubo que cambiarla también. Cobrado y pagado: 580 € en total (500 € acordados + 80 € por la tubería extra). Él factura lo suyo por su cuenta." },
       { "nombre": "Elena (madre de un atleta del club)", "relacion": "cliente, trabajo completado", "nota": "salón repintado sin problemas, con la furgoneta ya para mover el material. Cobrado 180 € en efectivo, menos 30 € de pintura. Contenta con el resultado." },
       { "nombre": "Berta (vecina de Elena)", "relacion": "cliente, trabajo completado", "nota": "valla y listones terminados en la semana fuerte de julio. Cobrados los 390 € en efectivo. Contenta." },
-      { "nombre": "Sr. Puig (propietario, varios pisos en alquiler)", "relacion": "cliente, trabajo completado, posible repetición", "nota": "piso de dos habitaciones terminado (el inquilino anterior lo dejó más sucio y con más agujeros en la pared de lo esperado, algo más de trabajo de preparación de lo previsto, sin coste extra). Cobrados los 580 € en efectivo. Puig quedó satisfecho y ha hablado de otro piso suyo para agosto, sin cerrar todavía." },
+      { "nombre": "Sr. Puig (propietario, varios pisos en alquiler)", "relacion": "cliente recurrente", "nota": "primer piso (580 €) y segundo piso (600 €, sin incidentes esta vez) ya terminados y cobrados en efectivo. Es su primer cliente de verdad recurrente; puede seguir saliendo trabajo de sus otros pisos." },
       { "nombre": "Nuria (amiga de Laura y David)", "relacion": "cliente, trabajo completado", "nota": "habitación infantil y armario terminados. Cobrados los 200 € en efectivo." },
       { "nombre": "Javier (compañero de Nippon Express)", "relacion": "cliente, trabajo completado", "nota": "grifo arreglado y azulejos rejuntados. Cobrados los 120 € en efectivo." },
-      { "nombre": "Vecino de Puig (nuevo lead para agosto)", "relacion": "lead, sin presupuesto", "nota": "preguntó durante la semana de captación si Raghib tiene hueco en agosto para pintar una cocina; sin concretar todavía." },
-      { "nombre": "Dani (amigo)", "relacion": "cliente, trabajo completado, primera factura", "nota": "le contrató un trabajo de dos días precisamente para que Raghib pudiera facturarlo ya dado de alta. Primera factura real de su vida: 300 € + 21% IVA = 363 €, cobrados en efectivo. De esos 363 €, 63 € son IVA que no es suyo: lo ha cobrado en nombre de Hacienda y tendrá que liquidarlo en su próxima declaración trimestral." }
+      { "nombre": "Vecino de Puig (cocina)", "relacion": "cliente, trabajo completado", "nota": "cocina pintada; la grasa acumulada en las paredes le dio más trabajo de limpieza previa de lo esperado, sin coste extra. Cobrados 350 € en efectivo, menos 50 € de material." },
+      { "nombre": "Dani (amigo)", "relacion": "cliente, trabajo completado, primera factura", "nota": "le contrató un trabajo de dos días precisamente para que Raghib pudiera facturarlo ya dado de alta. Primera factura real de su vida: 300 € + 21% IVA = 363 €, cobrados en efectivo. De esos 363 €, 63 € son IVA que no es suyo: lo ha cobrado en nombre de Hacienda y tendrá que liquidarlo en su próxima declaración trimestral." },
+      { "nombre": "Miguel (coordinador del patronato de atletismo)", "relacion": "cliente institucional, trabajo completado", "nota": "favor de dos días (pintura/arreglos en una sala del patronato), sin relación ya con el tema del paro. Al ser una entidad, le pidieron factura: 200 € + IVA = 242 €, pagados por transferencia (su primer cobro que no es en efectivo). 42 € más de IVA pendiente de liquidar." }
     ],
     "formacion": [
       "Grado en Relaciones Laborales y Recursos Humanos",
@@ -55,8 +56,9 @@
     "forma_legal": "autónomo",
     "fecha_alta": "2027-07-26",
     "proyectos": [
-      { "cliente": "Sr. Puig (segundo piso)", "estado": "pendiente de presupuesto", "mes": "agosto 2027" },
-      { "cliente": "Vecino de Puig (cocina)", "estado": "lead, sin presupuesto", "mes": "agosto 2027" }
+      { "cliente": "Sr. Puig (segundo piso)", "estado": "completado", "mes": "agosto 2027" },
+      { "cliente": "Vecino de Puig (cocina)", "estado": "completado", "mes": "agosto 2027" },
+      { "cliente": "Miguel (patronato de atletismo)", "estado": "completado", "mes": "agosto 2027" }
     ],
     "empleados": [],
     "cuentas": { "caja": 0, "deudas": 0 }
@@ -91,6 +93,8 @@
     { "semana": 27, "resumen": "Con dos semanas de vacaciones de Nippon Express, usó la primera entera para hacer los cuatro trabajos seguidos: Berta, luego el piso de Puig (el más grande; el inquilino anterior lo dejó más sucio y con más agujeros de lo esperado, sin coste extra), Nuria y Javier. Cobró los 1.290 € en efectivo entre los cuatro, con 115 € de materiales (pintura y rejuntado) para Puig, Nuria y Javier. Terminó la semana con energía muy baja (22/100): volvió a usar unas vacaciones para trabajar a tope en vez de descansar, como ya le pasó con el baño." },
     { "semana": 28, "resumen": "Dedicó la segunda semana de vacaciones a buscar clientes para agosto en vez de ejecutar trabajos, lo que le permitió recuperar algo de energía. Puig ha hablado de otro piso suyo para agosto, sin cerrar todavía, y un vecino de Puig preguntó por pintar una cocina." },
     { "semana": 29, "resumen": "Decisión grande: dejará Nippon Express en septiembre (todavía no ha pasado, es su plan). Se dio de alta como autónomo (modelo 036/037 y RETA, tarifa plana, +80 €/mes de cuota) aprovechando un trabajo de dos días que le ofreció su amigo Dani como favor para poder facturarlo: su primera factura real, 300 € + IVA = 363 €, de los cuales 63 € son IVA que debe a Hacienda. Al investigar cómo compatibilizar esto con el paro, descubrió un problema serio: una baja voluntaria en Nippon Express normalmente NO da derecho a la prestación por desempleo en España, salvo excepciones concretas que no son su caso. Tiene que decidir cómo ajustar el plan con esta información." },
-    { "semana": 30, "resumen": "Descartado el plan de Miguel (alta y baja de dos días, que no le habría dado derecho a nada y además era arriesgado), confirmó algo real de su pasado: tiene un derecho a paro suspendido, no agotado, de un trabajo anterior a Nippon Express, reactivable al dejar Nippon Express. Al ser autónomo, puede capitalizarlo en pago único: 3 meses de derecho, unos 2.280 € de golpe, que cobrará en septiembre cuando formalice la baja de verdad, no antes. Entra agosto: sueldo y atletismo (+1.750 €), gastos fijos (-1.220 €)." }
+    { "semana": 30, "resumen": "Descartado el plan de Miguel (alta y baja de dos días, que no le habría dado derecho a nada y además era arriesgado), confirmó algo real de su pasado: tiene un derecho a paro suspendido, no agotado, de un trabajo anterior a Nippon Express, reactivable al dejar Nippon Express. Al ser autónomo, puede capitalizarlo en pago único: 3 meses de derecho, unos 2.280 € de golpe, que cobrará en septiembre cuando formalice la baja de verdad, no antes. Entra agosto: sueldo y atletismo (+1.750 €), gastos fijos (-1.220 €)." },
+    { "semana": 31, "resumen": "Cerró el segundo piso de Puig (600 €, sin incidentes esta vez) y la cocina de su vecino (350 €, con más grasa acumulada de la esperada en las paredes pero sin coste extra)." },
+    { "semana": 32, "resumen": "Hizo el favor de dos días a Miguel en el patronato de atletismo, ya sin relación con el paro: al ser una entidad le pidieron factura (200 € + IVA = 242 €, pagado por transferencia, su primer cobro no en efectivo). Entre los tres trabajos de agosto, terminó la quincena con energía muy baja (14/100) — tercera vez que llena un periodo de descanso o agenda floja con trabajo sin parar." }
   ]
 }
