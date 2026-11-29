@@ -1,7 +1,7 @@
 {
-  "calendario": { "fecha_simulada": "2027-05-10", "semana_numero": 19 },
+  "calendario": { "fecha_simulada": "2027-05-17", "semana_numero": 20 },
   "economia": {
-    "dinero_disponible": 3325,
+    "dinero_disponible": 3475,
     "deudas": 0,
     "ingresos_mensuales": [
       { "fuente": "Nippon Express", "importe": 1500 },
@@ -21,16 +21,17 @@
     "atletismo": { "rol": "Coordinación y entrenamientos", "horas_semana": 6 }
   },
   "personal": {
-    "energia": 55,
-    "estres": 28,
-    "reputacion_construccion": 25,
+    "energia": 50,
+    "estres": 27,
+    "reputacion_construccion": 28,
     "contactos": [
       { "nombre": "Mikel (compañero de atletismo)", "relacion": "contacto personal", "nota": "primer trabajo completado: habitación pintada y grieta arreglada, cobrado 220 € en efectivo sin factura; contento con el resultado" },
       { "nombre": "Su padre", "relacion": "familia, ex-albañil", "nota": "hizo el alicatado y los acabados del baño con Raghib; sigue dispuesto a ayudarle en lo que venga" },
       { "nombre": "Iñigo (amigo de Mikel)", "relacion": "contacto personal", "nota": "trabajo completado en solitario (puerta ajustada y pasillo repintado), cobrado 90 € en efectivo sin factura; contento, aunque la puerta le costó dos intentos" },
       { "nombre": "Laura y David (cliente de Habitissimo)", "relacion": "cliente, trabajo completado", "nota": "reforma completa del baño terminada y cobrada entera (2.300 € en efectivo, sin factura). Muy contentos con el resultado; han dicho que lo recomendarán y le han dejado hacer fotos del baño terminado para que las use." },
       { "nombre": "Carlos (fontanero autónomo)", "relacion": "subcontratista", "nota": "terminó su parte: encontró una tubería vieja corroída detrás de la pared que no estaba prevista y hubo que cambiarla también. Cobrado y pagado: 580 € en total (500 € acordados + 80 € por la tubería extra). Él factura lo suyo por su cuenta." },
-      { "nombre": "Elena (madre de un atleta del club)", "relacion": "cliente, trabajo programado", "nota": "acordado repintar su salón por 180 € en efectivo; fecha fijada para dentro de un par de semanas, después de que Raghib descanse" }
+      { "nombre": "Elena (madre de un atleta del club)", "relacion": "cliente, trabajo completado", "nota": "salón repintado sin problemas, con la furgoneta ya para mover el material. Cobrado 180 € en efectivo, menos 30 € de pintura. Contenta con el resultado." },
+      { "nombre": "Berta (vecina de Elena)", "relacion": "lead nuevo, sin decidir", "nota": "le interesa pintar la fachada o la valla exterior de su casa; trabajo al aire libre, distinto a lo que ha hecho hasta ahora (dependiente del tiempo). Todavía sin presupuesto ni fecha." }
     ],
     "formacion": [
       "Grado en Relaciones Laborales y Recursos Humanos",
@@ -57,6 +58,7 @@
     { "semana": 15, "resumen": "Terminó los acabados del baño (silicona, grifería, sanitarios) con su padre. Laura y David quedaron muy contentos, pagaron los 2.000 € restantes en efectivo (primer trabajo grande cerrado del todo) y le dejaron hacer fotos del resultado. Acordó con Elena repintar su salón por 180 €, con fecha dentro de un par de semanas, después de descansar." },
     { "semana": 16, "resumen": "Se tomó el fin de semana libre de verdad, sin tocar nada del negocio, para recuperarse después de varias semanas muy exigentes. Le hizo falta." },
     { "semana": 17, "resumen": "Decidió que todavía no es el momento de darse de alta: quiere más colchón de ahorro antes de dar el salto. Fijó su propia estrategia: el día que se dé de alta como autónomo, deja Nippon Express (todavía no ha pasado nada de esto, solo es el plan). Semana tranquila, sin trabajos nuevos, recuperando ritmo. Entra mayo: sueldo y atletismo (+1.750 €), gastos fijos (-1.100 €)." },
-    { "semana": 18, "resumen": "Fijó su número exacto: entre 15.000 € y 20.000 € de colchón antes de darse de alta y dejar Nippon Express. Compró una furgoneta de segunda mano por 4.200 € para llevar material a las obras, lo que también le añade un gasto fijo nuevo: seguro del vehículo (+40 €/mes en gastos_mensuales, ahora 1.140 €). El trabajo de Elena sigue pendiente, programado para pronto." }
+    { "semana": 18, "resumen": "Fijó su número exacto: entre 15.000 € y 20.000 € de colchón antes de darse de alta y dejar Nippon Express. Compró una furgoneta de segunda mano por 4.200 € para llevar material a las obras, lo que también le añade un gasto fijo nuevo: seguro del vehículo (+40 €/mes en gastos_mensuales, ahora 1.140 €). El trabajo de Elena sigue pendiente, programado para pronto." },
+    { "semana": 19, "resumen": "Hizo el trabajo de Elena (repintar el salón) sin incidentes, ya con la furgoneta para mover el material: cobró 180 €, menos 30 € de pintura. En paralelo siguió buscando clientes y le salió un nuevo lead: Berta, vecina de Elena, interesada en pintar la fachada o la valla exterior de su casa, un tipo de trabajo distinto (exterior, dependiente del tiempo) a lo que ha hecho hasta ahora." }
   ]
 }
