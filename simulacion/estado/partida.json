@@ -1,7 +1,7 @@
 {
-  "calendario": { "fecha_simulada": "2027-04-12", "semana_numero": 15 },
+  "calendario": { "fecha_simulada": "2027-04-26", "semana_numero": 17 },
   "economia": {
-    "dinero_disponible": 4895,
+    "dinero_disponible": 6875,
     "deudas": 0,
     "ingresos_mensuales": [
       { "fuente": "Nippon Express", "importe": 1500 },
@@ -16,22 +16,22 @@
     "atletismo": { "rol": "Coordinación y entrenamientos", "horas_semana": 6 }
   },
   "personal": {
-    "energia": 22,
-    "estres": 42,
-    "reputacion_construccion": 10,
+    "energia": 55,
+    "estres": 28,
+    "reputacion_construccion": 25,
     "contactos": [
       { "nombre": "Mikel (compañero de atletismo)", "relacion": "contacto personal", "nota": "primer trabajo completado: habitación pintada y grieta arreglada, cobrado 220 € en efectivo sin factura; contento con el resultado" },
-      { "nombre": "Su padre", "relacion": "familia, ex-albañil", "nota": "hizo el alicatado con Raghib; terminaron agotados y con un par de azulejos mal cortados por las prisas" },
+      { "nombre": "Su padre", "relacion": "familia, ex-albañil", "nota": "hizo el alicatado y los acabados del baño con Raghib; sigue dispuesto a ayudarle en lo que venga" },
       { "nombre": "Iñigo (amigo de Mikel)", "relacion": "contacto personal", "nota": "trabajo completado en solitario (puerta ajustada y pasillo repintado), cobrado 90 € en efectivo sin factura; contento, aunque la puerta le costó dos intentos" },
-      { "nombre": "Laura y David (cliente de Habitissimo)", "relacion": "cliente nuevo, sin relación personal previa", "nota": "reforma completa del baño por 2.300 € en efectivo, sin factura, sin garantía formal (300 € ya adelantados, 2.000 € pendientes al terminar). El alicatado ya está casi todo puesto; faltan los acabados finales (silicona, grifería, sanitarios) para la semana que viene." },
+      { "nombre": "Laura y David (cliente de Habitissimo)", "relacion": "cliente, trabajo completado", "nota": "reforma completa del baño terminada y cobrada entera (2.300 € en efectivo, sin factura). Muy contentos con el resultado; han dicho que lo recomendarán y le han dejado hacer fotos del baño terminado para que las use." },
       { "nombre": "Carlos (fontanero autónomo)", "relacion": "subcontratista", "nota": "terminó su parte: encontró una tubería vieja corroída detrás de la pared que no estaba prevista y hubo que cambiarla también. Cobrado y pagado: 580 € en total (500 € acordados + 80 € por la tubería extra). Él factura lo suyo por su cuenta." },
-      { "nombre": "Elena (madre de un atleta del club)", "relacion": "lead, presupuesto enviado", "nota": "le mandó presupuesto para repintar el salón; interesada, todavía sin fecha ni respuesta final" }
+      { "nombre": "Elena (madre de un atleta del club)", "relacion": "cliente, trabajo programado", "nota": "acordado repintar su salón por 180 € en efectivo; fecha fijada para dentro de un par de semanas, después de que Raghib descanse" }
     ],
     "formacion": [
       "Grado en Relaciones Laborales y Recursos Humanos",
       "Máster en Prevención de Riesgos Laborales (en curso)"
     ],
-    "conocimiento_construccion": "incipiente: el fin de semana de alicatado, agotado, cortó mal un par de azulejos y en un momento se quedó mareado subido a un taburete con la radial en la mano — nada pasó, pero con su formación de PRL sabe perfectamente que así es como ocurren los accidentes de verdad"
+    "conocimiento_construccion": "incipiente, pero con su primer trabajo grande completado de principio a fin (reforma de baño con fontanero subcontratado); el susto de la radial en la semana 14 le quedó como aviso serio sobre no trabajar agotado"
   },
   "empresa": null,
   "historial_eventos": [
@@ -48,6 +48,8 @@
     { "semana": 11, "resumen": "Cuadró el calendario con su padre y con Carlos: demolición y tuberías un fin de semana largo (jueves a domingo), dos días de secado del impermeabilizante, y alicatado y acabados el fin de semana siguiente. El problema: el tramo de jueves y viernes no lo cubren sus horas libres normales — necesitaría pedir dos días de vacaciones en Nippon Express para tener tiempo seguido. Todavía no lo ha pedido." },
     { "semana": 12, "resumen": "Pidió los dos días de vacaciones en Nippon Express para el jueves y el viernes; se los aprobaron sin problema. Dijo abiertamente que si este trabajo le va bien, se plantea dejar Nippon Express más adelante para centrarse por completo en el negocio (de momento es solo una intención, nada ha cambiado en su empleo). Jueves a domingo: demolición del baño con su padre y tuberías con Carlos. Al abrir la pared apareció una tubería vieja corroída que no estaba prevista; Carlos la cambió también, cobrando 580 € en total en vez de los 500 € acordados, ya pagados. Toca ahora esperar dos días de secado del impermeabilizante antes del alicatado." },
     { "semana": 13, "resumen": "En los días de secado no descansó: compró los materiales que faltaban (azulejos, sanitarios, grifería) por 950 €, y siguió moviendo la voz del negocio. Le salió un nuevo lead, Elena, madre de un atleta del club, interesada en repintar su salón, todavía sin presupuesto. Entra abril: sueldo y atletismo (+1.750 €), gastos fijos (-1.100 €)." },
-    { "semana": 14, "resumen": "Siguió a tope con todo: Nippon Express, máster, atletismo, un presupuesto a Elena, y encima el fin de semana de alicatado con su padre. Llegó agotado (energía 22/100): cortó mal un par de azulejos por las prisas (-40 € en material de más) y en un momento, subido a un taburete con la radial en la mano, se quedó mareado un instante. No pasó nada, pero reconoce que así es exactamente como se producen los accidentes de obra de verdad. Quedan los acabados finales para la semana que viene." }
+    { "semana": 14, "resumen": "Siguió a tope con todo: Nippon Express, máster, atletismo, un presupuesto a Elena, y encima el fin de semana de alicatado con su padre. Llegó agotado (energía 22/100): cortó mal un par de azulejos por las prisas (-40 € en material de más) y en un momento, subido a un taburete con la radial en la mano, se quedó mareado un instante. No pasó nada, pero reconoce que así es exactamente como se producen los accidentes de obra de verdad. Quedan los acabados finales para la semana que viene." },
+    { "semana": 15, "resumen": "Terminó los acabados del baño (silicona, grifería, sanitarios) con su padre. Laura y David quedaron muy contentos, pagaron los 2.000 € restantes en efectivo (primer trabajo grande cerrado del todo) y le dejaron hacer fotos del resultado. Acordó con Elena repintar su salón por 180 €, con fecha dentro de un par de semanas, después de descansar." },
+    { "semana": 16, "resumen": "Se tomó el fin de semana libre de verdad, sin tocar nada del negocio, para recuperarse después de varias semanas muy exigentes. Le hizo falta." }
   ]
 }
