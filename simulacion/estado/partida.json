@@ -1,5 +1,5 @@
 {
-  "calendario": { "fecha_simulada": "2027-06-14", "semana_numero": 24 },
+  "calendario": { "fecha_simulada": "2027-06-28", "semana_numero": 26 },
   "economia": {
     "dinero_disponible": 4085,
     "deudas": 0,
@@ -21,9 +21,9 @@
     "atletismo": { "rol": "Coordinación y entrenamientos", "horas_semana": 6 }
   },
   "personal": {
-    "energia": 46,
-    "estres": 26,
-    "reputacion_construccion": 28,
+    "energia": 44,
+    "estres": 24,
+    "reputacion_construccion": 30,
     "contactos": [
       { "nombre": "Mikel (compañero de atletismo)", "relacion": "contacto personal", "nota": "primer trabajo completado: habitación pintada y grieta arreglada, cobrado 220 € en efectivo sin factura; contento con el resultado" },
       { "nombre": "Su padre", "relacion": "familia, ex-albañil", "nota": "hizo el alicatado y los acabados del baño con Raghib; sigue dispuesto a ayudarle en lo que venga" },
@@ -31,8 +31,10 @@
       { "nombre": "Laura y David (cliente de Habitissimo)", "relacion": "cliente, trabajo completado", "nota": "reforma completa del baño terminada y cobrada entera (2.300 € en efectivo, sin factura). Muy contentos con el resultado; han dicho que lo recomendarán y le han dejado hacer fotos del baño terminado para que las use." },
       { "nombre": "Carlos (fontanero autónomo)", "relacion": "subcontratista", "nota": "terminó su parte: encontró una tubería vieja corroída detrás de la pared que no estaba prevista y hubo que cambiarla también. Cobrado y pagado: 580 € en total (500 € acordados + 80 € por la tubería extra). Él factura lo suyo por su cuenta." },
       { "nombre": "Elena (madre de un atleta del club)", "relacion": "cliente, trabajo completado", "nota": "salón repintado sin problemas, con la furgoneta ya para mover el material. Cobrado 180 € en efectivo, menos 30 € de pintura. Contenta con el resultado." },
-      { "nombre": "Berta (vecina de Elena)", "relacion": "cliente, trabajo programado", "nota": "visitó la valla en persona: detectó un par de listones de madera podridos y le ofreció cambiarlos antes de pintar. Presupuesto aceptado: 390 € en total (350 € pintura + 40 € por los listones), a pagar al terminar. Pendiente de encontrar unos días secos para hacerlo." },
-      { "nombre": "Sr. Puig (propietario, varios pisos en alquiler)", "relacion": "cliente, trabajo programado", "nota": "negoció con él: en vez de igualar la competencia (480 €) o mantener su precio inicial (650 €), ofreció 580 €, más cerca del suyo, explicando el cuidado del trabajo y la reforma de baño que ya tiene a sus espaldas. Puig aceptó y ha insinuado que podría repetir con otros pisos si esto va bien. Trabajo programado, pendiente de fecha concreta." }
+      { "nombre": "Berta (vecina de Elena)", "relacion": "cliente, trabajo programado para julio", "nota": "visitó la valla en persona: detectó un par de listones de madera podridos y le ofreció cambiarlos antes de pintar. Presupuesto aceptado: 390 € en total (350 € pintura + 40 € por los listones), a pagar al terminar. Movido a julio, sin problema por su parte, para agruparlo con los demás trabajos." },
+      { "nombre": "Sr. Puig (propietario, varios pisos en alquiler)", "relacion": "cliente, trabajo programado para julio", "nota": "negoció con él: en vez de igualar la competencia (480 €) o mantener su precio inicial (650 €), ofreció 580 €, más cerca del suyo, explicando el cuidado del trabajo y la reforma de baño que ya tiene a sus espaldas. Puig aceptó, sin problema en esperar a julio, y ha insinuado que podría repetir con otros pisos si esto va bien." },
+      { "nombre": "Nuria (amiga de Laura y David)", "relacion": "cliente, trabajo programado para julio", "nota": "le recomendaron a Raghib tras ver el baño de Laura y David. Quiere repintar la habitación de su hijo y repasar un armario empotrado; presupuesto cerrado en 200 € en efectivo, programado para julio." },
+      { "nombre": "Compañero de Nippon Express (sin concretar)", "relacion": "lead, sin presupuesto", "nota": "un compañero de turno ha preguntado por un arreglo pequeño en su casa; todavía no han hablado de alcance ni precio." }
     ],
     "formacion": [
       "Grado en Relaciones Laborales y Recursos Humanos",
@@ -64,6 +66,8 @@
     { "semana": 20, "resumen": "Antes de responder a Berta, se estudió bien el trabajo exterior: pintura resistente a la intemperie, necesidad de días secos antes y después, riesgos de trabajo en altura si fuera una fachada. Al preguntarle con calma a Berta, resultó ser 'solo' una valla de jardín de 1,5-2 m, mucho más simple que una fachada de edificio. Todavía no le ha dado presupuesto." },
     { "semana": 21, "resumen": "Fue a ver la valla de Berta en persona. Se fijó en un par de listones de madera podridos que ella no había mencionado y le ofreció cambiarlos antes de pintar. Presupuesto aceptado: 390 € en total (350 € pintura + 40 € listones), a pagar al terminar, pendiente de encontrar días secos para hacerlo." },
     { "semana": 22, "resumen": "Siguió buscando trabajos de interior para seguir ganando experiencia y contactos. Le salió el Sr. Puig, propietario de varios pisos de alquiler, que quiere repintar un piso de dos habitaciones entero antes de nuevos inquilinos — el interior más grande que le han ofrecido, y con posibilidad de repetir si sale bien. Puig le ha dicho que tiene otro presupuesto más barato y le pide igualar el precio o justificar el suyo. Entra junio: sueldo y atletismo (+1.750 €), gastos fijos (-1.140 €)." },
-    { "semana": 23, "resumen": "Negoció con Puig: en vez de igualar los 480 € de la competencia o mantener sus 650 € iniciales, ofreció un punto medio de 580 € más cerca de su precio, explicando el cuidado de su trabajo y la reforma de baño que ya ha completado. Puig aceptó y dejó caer que podría repetir con otros pisos si esto sale bien. Trabajo programado, fecha por confirmar." }
+    { "semana": 23, "resumen": "Negoció con Puig: en vez de igualar los 480 € de la competencia o mantener sus 650 € iniciales, ofreció un punto medio de 580 € más cerca de su precio, explicando el cuidado de su trabajo y la reforma de baño que ya ha completado. Puig aceptó y dejó caer que podría repetir con otros pisos si esto sale bien. Trabajo programado, fecha por confirmar." },
+    { "semana": 24, "resumen": "Dedicó la semana a buscar clientes en vez de ejecutar trabajos. Movió el de Berta y el de Puig a julio, sin problema por su parte, para organizarlos junto a lo que fuera saliendo." },
+    { "semana": 25, "resumen": "Siguió buscando clientes. Le llegaron dos cosas más: Nuria, amiga de Laura y David, recomendada tras ver el baño (200 €, habitación infantil y armario, cerrado para julio), y un compañero de Nippon Express que preguntó por un arreglo pequeño, todavía sin concretar. Ya tiene cuatro trabajos en cola para julio." }
   ]
 }
