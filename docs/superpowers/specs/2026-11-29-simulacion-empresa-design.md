@@ -144,6 +144,13 @@ Raghib eligió la opción 3.
     para una constructora: prevención de riesgos y gestión de personal).
   - Estas cifras concretas son una propuesta de partida y se pueden ajustar
     antes de empezar a jugar.
+  - Estos compromisos **evolucionan** con el calendario simulado y con lo
+    que pase en la partida: el máster en PRL tiene una fecha de fin que
+    liberará horas cuando llegue, y el trabajo en Nippon Express (horario,
+    posibles ascensos, reducción de jornada o dejar el empleo) puede cambiar
+    por eventos propios del trabajo o como consecuencia de cómo vaya la
+    empresa. El archivo de estado debe modelar estos compromisos como algo
+    que cambia con el tiempo, no como una constante fija.
 
 ## Alcance de la V1
 
