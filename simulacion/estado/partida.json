@@ -1,7 +1,7 @@
 {
-  "calendario": { "fecha_simulada": "2027-02-08", "semana_numero": 6 },
+  "calendario": { "fecha_simulada": "2027-02-15", "semana_numero": 7 },
   "economia": {
-    "dinero_disponible": 4600,
+    "dinero_disponible": 4805,
     "deudas": 0,
     "ingresos_mensuales": [
       { "fuente": "Nippon Express", "importe": 1500 },
@@ -16,17 +16,18 @@
     "atletismo": { "rol": "Coordinación y entrenamientos", "horas_semana": 6 }
   },
   "personal": {
-    "energia": 60,
-    "estres": 35,
-    "reputacion_construccion": 0,
+    "energia": 52,
+    "estres": 31,
+    "reputacion_construccion": 3,
     "contactos": [
-      { "nombre": "Mikel (compañero de atletismo)", "relacion": "contacto personal", "nota": "primer trabajo cerrado: pintar una habitación y arreglar una grieta cosmética, por 220 € en efectivo sin factura; programado para la semana que viene" }
+      { "nombre": "Mikel (compañero de atletismo)", "relacion": "contacto personal", "nota": "primer trabajo completado: habitación pintada y grieta arreglada, cobrado 220 € en efectivo sin factura; contento con el resultado" },
+      { "nombre": "Su padre", "relacion": "familia, ex-albañil", "nota": "le ayudó con el primer trabajo de verdad; sabe de oficio (enlucido, pintura, cálculo de material) y se ha ofrecido a seguir echándole una mano" }
     ],
     "formacion": [
       "Grado en Relaciones Laborales y Recursos Humanos",
       "Máster en Prevención de Riesgos Laborales (en curso)"
     ],
-    "conocimiento_construccion": "básico: precios orientativos, diferencias autónomo/sociedad, estimación de inversión inicial, y ahora buscando activamente clientes en su entorno"
+    "conocimiento_construccion": "incipiente: ha completado su primer trabajo real (pintura y arreglo de grieta) con su padre guiándole en el enlucido y el cálculo de material; empieza a distinguir lo que sabe de lo que todavía no"
   },
   "empresa": null,
   "historial_eventos": [
@@ -34,6 +35,7 @@
     { "semana": 2, "resumen": "Investigó cuánto cobra la competencia por reformas pequeñas (baño, pintar una habitación) para tener una referencia de precios, y empezó a leer sobre las diferencias entre darse de alta como autónomo y constituir una sociedad limitada." },
     { "semana": 3, "resumen": "Calculó la inversión inicial que necesitaría (herramienta básica y furgoneta de segunda mano) y repasó cómo podría pagarla: ahorros propios, un préstamo ICO de nueva creación, o pedírselo a algún familiar. No ha gastado nada todavía." },
     { "semana": 4, "resumen": "Empezó a preguntar en su entorno por trabajos pendientes. Mikel, un compañero de atletismo, tiene una habitación por pintar y una grieta que arreglar, y han hablado de palabra de hacerlo en efectivo y sin factura, sin que Raghib tenga ningún alta todavía (ni autónomo, ni IAE, ni RETA). Han quedado en cerrar precio y fecha la semana que viene." },
-    { "semana": 5, "resumen": "Visitó la habitación de Mikel: es algo más grande de lo que esperaba y la grieta es solo cosmética (enlucido, no estructural). Cerró precio en 220 € y compró ya pintura, masilla y cinta por su cuenta (-50 €) para empezar la semana que viene; la pared parece bastante absorbente, así que no está del todo seguro de que la pintura calculada vaya a llegar para dos manos completas." }
+    { "semana": 5, "resumen": "Visitó la habitación de Mikel: es algo más grande de lo que esperaba y la grieta es solo cosmética (enlucido, no estructural). Cerró precio en 220 € y compró ya pintura, masilla y cinta por su cuenta (-50 €) para empezar la semana que viene; la pared parece bastante absorbente, así que no está del todo seguro de que la pintura calculada vaya a llegar para dos manos completas." },
+    { "semana": 6, "resumen": "Hizo el trabajo en un fin de semana con su padre, que fue albañil: le enseñó a reparar bien la grieta (enlucido) y, cuando la pintura calculada se quedó corta por lo absorbente que era la pared, su padre supo calcular justo cuánto más necesitaban para no desperdiciar (+15 € en un bote adicional). Mikel quedó satisfecho y pagó 220 € en efectivo. Su padre se ha ofrecido a seguir ayudándole en próximos trabajos." }
   ]
 }
