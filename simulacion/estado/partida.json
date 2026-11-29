@@ -1,7 +1,7 @@
 {
-  "calendario": { "fecha_simulada": "2028-02-14", "semana_numero": 59 },
+  "calendario": { "fecha_simulada": "2028-03-13", "semana_numero": 63 },
   "economia": {
-    "dinero_disponible": 10440,
+    "dinero_disponible": 9660,
     "deudas": 0,
     "ingresos_mensuales": [
       { "fuente": "Coordinación atletismo", "importe": 250 }
@@ -20,8 +20,8 @@
     "atletismo": { "rol": "Coordinación y entrenamientos", "horas_semana": 6 }
   },
   "personal": {
-    "energia": 22,
-    "estres": 38,
+    "energia": 35,
+    "estres": 36,
     "reputacion_construccion": 88,
     "contactos": [
       { "nombre": "Mikel (compañero de atletismo)", "relacion": "contacto personal", "nota": "primer trabajo completado: habitación pintada y grieta arreglada, cobrado 220 € en efectivo sin factura; contento con el resultado" },
@@ -42,7 +42,7 @@
       { "nombre": "Gestoría (sin nombre concretado)", "relacion": "proveedor de servicios", "nota": "contratada por 50 €/mes para llevar las declaraciones trimestrales (IVA, IRPF) y la contabilidad básica. Con ella, liquidó el IVA pendiente del tercer trimestre (105 €) y un pequeño pago fraccionado de IRPF (80 €) por los meses que lleva de alta." },
       { "nombre": "Marta (cliente de portal, cocina)", "relacion": "cliente, trabajo completado tras disputa", "nota": "no quedó conforme con un rincón del acabado de su cocina y retrasó el pago. Lo arregló gratis para no perder la relación; cobró 400 € de los 450 € presupuestados tras la negociación." },
       { "nombre": "Óptica Vilar (negocio local)", "relacion": "cliente de negocio", "nota": "repintó la óptica entera (sala de espera y trastienda) fuera de horario comercial para no afectar las ventas. Cobrados 650 €, su primer cliente de negocio propiamente dicho, no un particular. Le ha referido a otro negocio para enero/febrero (700 €)." },
-      { "nombre": "Sr. Puig (cuarto y quinto inmueble)", "relacion": "cliente recurrente", "nota": "cuarto trabajo en el último trimestre de 2027 (500 €) y un quinto en enero de 2028 (550 €); ya es, con diferencia, su cliente más repetido." },
+      { "nombre": "Sr. Puig (cuarto y quinto inmueble)", "relacion": "cliente recurrente", "nota": "cuarto trabajo en el último trimestre de 2027 (500 €) y un quinto en enero de 2028 (550 €); ya es, con diferencia, su cliente más repetido. Un sexto trabajo se retrasó dos semanas por la gripe de Raghib; lo entendió sin problema." },
       { "nombre": "Negocio referido por Óptica Vilar", "relacion": "cliente de negocio", "nota": "repintado de oficina referido por Óptica Vilar; cobrados 700 €." },
       { "nombre": "Toni (amigo)", "relacion": "colaborador informal, sin alta", "nota": "ha ayudado en varios trabajos de enero-febrero (unos 400 € pagados en efectivo en total). Se hizo un corte leve en una obra con una herramienta; no fue grave, pero fue el primer susto real de lo que se habló al empezar esta colaboración: sin alta, sin cobertura ninguna si pasa algo de verdad." }
     ],
@@ -50,7 +50,7 @@
       "Grado en Relaciones Laborales y Recursos Humanos",
       "Máster en Prevención de Riesgos Laborales (finalizado, aprobado)"
     ],
-    "conocimiento_construccion": "ya dado de alta como autónomo, con gestoría propia, formación cerrada (grado y máster) y tiempo completo real. Con la ayuda de Toni ha podido meterse en una reforma pequeña de cocina sin subcontratar nada, y sigue sumando clientes de negocio por referencia. El corte leve que tuvo Toni en una obra le confirmó en carne propia el riesgo del que ya era consciente al empezar esa colaboración sin alta."
+    "conocimiento_construccion": "ya dado de alta como autónomo, con gestoría propia, formación cerrada (grado y máster) y tiempo completo real. Tras meses sin parar de verdad, su propio cuerpo le paró a él: una gripe le tuvo una semana fuera de juego. Descubrió que, como autónomo al corriente del RETA, sí tiene derecho a una baja por incapacidad temporal, aunque con la tarifa plana la prestación sería muy baja — no le compensó el papeleo para una semana, pero ahora sabe que existe."
   },
   "empresa": {
     "estado": "activa",
@@ -121,6 +121,9 @@
     { "semana": 52, "resumen": "Decidió resolver el problema de manos contactando con Toni, un amigo que le echará una mano en las obras a cambio de efectivo, sin darlo de alta. Resuelve la capacidad a corto plazo, pero es un riesgo distinto al de sus primeros trabajos: ahora es su empresa la que emplearía a alguien sin declarar, expuesta a sanción si lo detecta la Inspección de Trabajo, y sin ninguna cobertura real si Toni se lesiona en una obra. Entra 2028: atletismo (+250 €) y gastos fijos (-1.270 €)." },
     { "semana": 54, "resumen": "Con Toni ayudando, encadenó trabajos: un quinto encargo de Puig (550 €), un referido (230 €), y se animó a meterse en una reforma pequeña de cocina (900 €, -150 € de material) sin subcontratar nada gracias a tener ayuda de verdad en obra." },
     { "semana": 56, "resumen": "Toni se hizo un corte leve con una herramienta en una obra. No fue grave, pero fue el primer susto real de lo que ya sabían al empezar esta colaboración sin alta: sin ninguna cobertura si pasa algo de verdad." },
-    { "semana": 58, "resumen": "Más trabajos pequeños y un negocio referido por Óptica Vilar (repintado de oficina, 700 €). Entra febrero: atletismo (+250 €) y gastos fijos (-1.270 €). Toni cobrado en total unos 400 € por su ayuda en el periodo." }
+    { "semana": 58, "resumen": "Más trabajos pequeños y un negocio referido por Óptica Vilar (repintado de oficina, 700 €). Entra febrero: atletismo (+250 €) y gastos fijos (-1.270 €). Toni cobrado en total unos 400 € por su ayuda en el periodo." },
+    { "semana": 60, "resumen": "Decidió seguir igual, sin tocar lo de Toni ni parar a descansar. Completó dos trabajos más (400 € en total, -100 € para Toni, -60 € de material), con la energía bajando otra vez hasta mínimos." },
+    { "semana": 61, "resumen": "El cuerpo paró lo que la cabeza no quería parar: una gripe fuerte le tuvo una semana entera sin poder trabajar. Tuvo que retrasar dos semanas un sexto encargo de Puig, que lo entendió sin problema. Descubrió que como autónomo sí tiene derecho a una baja por incapacidad temporal (aunque con la tarifa plana sería una prestación muy pequeña); no le compensó tramitarla para solo una semana, pero ahora sabe que existe para la próxima vez." },
+    { "semana": 63, "resumen": "Semana de recuperación obligada por la gripe; la energía sube de verdad por primera vez en mucho tiempo, no por decisión suya sino porque no le quedó otra. Entra marzo: atletismo (+250 €) y gastos fijos (-1.270 €)." }
   ]
 }
