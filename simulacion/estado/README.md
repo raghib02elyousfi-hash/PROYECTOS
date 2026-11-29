@@ -16,6 +16,7 @@
 | `economia.ingresos_mensuales` | lista de `{fuente, importe}` | Ingresos recurrentes al mes: `fuente` (texto) e `importe` (euros). |
 | `economia.gastos_mensuales` | entero | Gastos fijos mensuales en euros. |
 | `economia.iva_pendiente_hacienda` | entero (opcional) | IVA cobrado en facturas emitidas que todavía no se ha liquidado con Hacienda. No es dinero del jugador aunque esté dentro de `dinero_disponible`: se resta de ahí cuando llegue la declaración trimestral correspondiente (modelo 303). Solo aparece una vez que la empresa factura con IVA. El panel no lee este campo. |
+| `economia.pago_unico_paro_pendiente` | objeto (opcional) | Un pago único de paro capitalizado al que el jugador tiene derecho real, pero todavía no cobrado: `importe`, `meses_derecho` y una `condicion` en texto que dice exactamente qué tiene que pasar para que se cobre. Solo se suma a `dinero_disponible` (y se borra este campo) cuando esa condición se cumple de verdad en la narración, nunca antes. El panel no lee este campo. |
 | `tiempo` | objeto | Cómo se reparten las horas semanales. |
 | `tiempo.horas_libres_semana` | entero | Horas disponibles por semana tras trabajo, máster y atletismo. |
 | `tiempo.trabajo` | objeto | Empleo actual: `empresa`, `puesto`, `horas_semana`, `estado` (`"activo"` u otro valor acordado). Solo cambia si Raghib lo decide y lo narra. |
