@@ -15,6 +15,7 @@
 | `economia.deudas` | entero | Deudas pendientes en euros. |
 | `economia.ingresos_mensuales` | lista de `{fuente, importe}` | Ingresos recurrentes al mes: `fuente` (texto) e `importe` (euros). |
 | `economia.gastos_mensuales` | entero | Gastos fijos mensuales en euros. |
+| `economia.iva_pendiente_hacienda` | entero (opcional) | IVA cobrado en facturas emitidas que todavía no se ha liquidado con Hacienda. No es dinero del jugador aunque esté dentro de `dinero_disponible`: se resta de ahí cuando llegue la declaración trimestral correspondiente (modelo 303). Solo aparece una vez que la empresa factura con IVA. El panel no lee este campo. |
 | `tiempo` | objeto | Cómo se reparten las horas semanales. |
 | `tiempo.horas_libres_semana` | entero | Horas disponibles por semana tras trabajo, máster y atletismo. |
 | `tiempo.trabajo` | objeto | Empleo actual: `empresa`, `puesto`, `horas_semana`, `estado` (`"activo"` u otro valor acordado). Solo cambia si Raghib lo decide y lo narra. |
@@ -50,6 +51,7 @@ No se crea en la V1 (`empresa` vale `null` en el estado inicial). El generador d
 
 - `estado`: `"activa"` o `"cerrada"`. Una empresa `"cerrada"` tras un fracaso no es `null`: significa que hubo una empresa y que cerró. El panel debe reflejarlo así.
 - `forma_legal`: texto, por ejemplo `"autónomo"` o `"sociedad limitada"`.
-- `proyectos`: lista de obras o encargos.
+- `fecha_alta` (opcional): string `YYYY-MM-DD`, fecha en la que se dio de alta. Informativo; el panel no lo lee.
+- `proyectos`: lista de obras o encargos, cada uno con la forma libre que convenga en el momento (por ejemplo `{cliente, estado, mes}`); no hay un esquema fijo porque el panel no los lee todavía, solo el director de juego los usa para narrar.
 - `empleados`: lista de personal contratado.
 - `cuentas`: `caja` (dinero de la empresa) y `deudas` (deuda de la empresa), en euros. Un autónomo en España no separa legalmente su dinero personal del de su actividad: `economia.dinero_disponible`/`economia.deudas` es el único lugar donde vive la posición de caja real de Raghib en conjunto. `empresa.cuentas` lleva la contabilidad propia de la empresa para efectos narrativos, no un segundo bote de dinero real.
