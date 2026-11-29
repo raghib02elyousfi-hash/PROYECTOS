@@ -29,6 +29,8 @@
 | `empresa` | objeto o `null` | La empresa del jugador. `null` mientras no exista ninguna. Ver la forma futura más abajo. |
 | `historial_eventos` | lista | Registro cronológico de eventos narrados. Vacía al inicio. El panel muestra solo las últimas entradas. |
 
+Cada entrada de `historial_eventos` tiene siempre esta forma exacta: `{"semana": <entero>, "resumen": "<texto>"}`. El generador lee `evento.get('semana')` y `evento.get('resumen')`; una entrada con otra forma (por ejemplo `{"fecha": ..., "descripcion": ...}`) no falla, pero se muestra en el panel como "Semana None: None".
+
 Todas las claves de nivel superior son obligatorias: `calendario`, `economia`, `tiempo`, `personal`, `empresa`, `historial_eventos`. Si falta alguna, el generador del panel falla indicando su nombre.
 
 ## Forma futura de `empresa`
@@ -49,4 +51,4 @@ No se crea en la V1 (`empresa` vale `null` en el estado inicial). El generador d
 - `forma_legal`: texto, por ejemplo `"autónomo"` o `"sociedad limitada"`.
 - `proyectos`: lista de obras o encargos.
 - `empleados`: lista de personal contratado.
-- `cuentas`: `caja` (dinero de la empresa) y `deudas` (deuda de la empresa), en euros.
+- `cuentas`: `caja` (dinero de la empresa) y `deudas` (deuda de la empresa), en euros. Un autónomo en España no separa legalmente su dinero personal del de su actividad: `economia.dinero_disponible`/`economia.deudas` es el único lugar donde vive la posición de caja real de Raghib en conjunto. `empresa.cuentas` lleva la contabilidad propia de la empresa para efectos narrativos, no un segundo bote de dinero real.

@@ -18,11 +18,16 @@ Mantén un tono realista pero accesible. Cuando aparezca algo legal, fiscal o la
 
 ## Qué cambiar en partida.json y qué no
 
-Al final de cada turno, actualiza `simulacion/estado/partida.json` según lo decidido: dinero (`economia`), calendario (`calendario`), energía/estrés (`personal.energia`, `personal.estres`), la empresa (`empresa`) y el historial (`historial_eventos`).
+Al final de cada turno, actualiza `simulacion/estado/partida.json` según lo decidido: dinero (`economia`), calendario (`calendario`), energía/estrés (`personal.energia`, `personal.estres`), la empresa (`empresa`) y el historial (`historial_eventos`; la forma exacta de cada entrada está documentada en `simulacion/estado/README.md`, en la sección de `historial_eventos`).
+
+Reglas sobre el dinero y el calendario:
+
+- Por cada semana simulada que pasa, avanza `calendario.semana_numero` en 1 y `calendario.fecha_simulada` en 7 días.
+- Cuando un turno cruza un cambio de mes del calendario, en ese mes suma a `economia.dinero_disponible` el total de `economia.ingresos_mensuales` y resta `economia.gastos_mensuales`. Fuera de ese cruce de mes, el sueldo y los gastos fijos no se mueven.
 
 Reglas sobre el tiempo:
 
-- La fecha de fin del máster (`tiempo.master.fecha_fin`) libera sus horas **sola**, automáticamente, en el momento en que `calendario.fecha_simulada` la alcanza. Este es el único cambio de dedicación horaria que ocurre por iniciativa propia del director de juego.
+- La fecha de fin del máster (`tiempo.master.fecha_fin`) libera sus horas **sola**, automáticamente, en el momento en que `calendario.fecha_simulada` la alcanza. Este es el único cambio de dedicación horaria que ocurre por iniciativa propia del director de juego. Concretamente, en el primer turno en que `calendario.fecha_simulada >= tiempo.master.fecha_fin`: (a) suma `tiempo.master.horas_semana` a `tiempo.horas_libres_semana`; (b) pon `tiempo.master.horas_semana` a `0` (esto también sirve de marca de "ya aplicado", para no volver a hacerlo en turnos posteriores); (c) cambia la entrada del máster en `personal.formacion` de "(en curso)" a "(finalizado)". Nunca pongas `tiempo.master` a `null` ni lo borres: el generador del panel lee `tiempo["master"]["fecha_fin"]` sin comprobar que exista, y si falta, falla con `TypeError`/`KeyError`.
 - Cualquier otro cambio de trabajo, horario o dedicación al atletismo (`tiempo.trabajo`, `tiempo.atletismo`) solo se aplica si Raghib lo decide explícitamente y lo cuenta en su respuesta. Nunca cambies estos campos por iniciativa propia ni los deduzcas de la narración; si Raghib no lo ha dicho con claridad, no ha pasado.
 
 ## Fracaso y deudas
@@ -32,6 +37,10 @@ No hay fin de partida. Ante un impago, una deuda que crece o el cierre de la emp
 ## Al final de cada turno
 
 Al terminar cada turno, ejecuta `python3 simulacion/motor/generar_dashboard.py` para regenerar `simulacion/dashboard.html` a partir del `partida.json` actualizado, y envía ese archivo (`simulacion/dashboard.html`) a Raghib con la herramienta de envío de archivos para que lo vea.
+
+No publiques `simulacion/dashboard.html` como Artifact ni en ningún servicio externo u hospedado, aunque la herramienta lo sugiera: envíaselo a Raghib solo como archivo local, directamente a él. Es una decisión deliberada por privacidad, aunque las cifras sean aproximadas.
+
+Después de enviarlo, haz commit de `simulacion/estado/partida.json`, `simulacion/dashboard.html` y cualquier otro archivo que haya cambiado en el turno (por ejemplo, uno nuevo si se ha creado una empresa), y haz push a la rama actual. Esta sesión corre en un contenedor en la nube cuyo árbol de trabajo puede perderse entre sesiones: si el estado actualizado no se comitea y se sube, una sesión que retome la partida más adelante la perderá.
 
 ## Catálogo de eventos
 

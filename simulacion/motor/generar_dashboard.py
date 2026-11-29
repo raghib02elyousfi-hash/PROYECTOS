@@ -4,6 +4,7 @@ Lee ``simulacion/estado/partida.json`` y escribe ``simulacion/dashboard.html``.
 No tiene dependencias externas: solo la librería estándar de Python.
 """
 
+import html
 import json
 from pathlib import Path
 
@@ -53,12 +54,12 @@ def generar_dashboard_html(estado: dict) -> str:
     elif empresa.get("estado") == "cerrada":
         empresa_html = "Empresa cerrada"
     else:
-        empresa_html = f"Estado: {empresa.get('estado', 'desconocido')}"
+        empresa_html = f"Estado: {html.escape(str(empresa.get('estado', 'desconocido')))}"
 
     ultimos_eventos = historial_eventos[-MAX_EVENTOS_HISTORIAL:]
     if ultimos_eventos:
         filas_eventos = "\n".join(
-            f"<li>Semana {evento.get('semana')}: {evento.get('resumen')}</li>"
+            f"<li>Semana {evento.get('semana')}: {html.escape(str(evento.get('resumen')))}</li>"
             for evento in ultimos_eventos
         )
     else:
@@ -66,7 +67,7 @@ def generar_dashboard_html(estado: dict) -> str:
 
     trabajo = tiempo["trabajo"]
 
-    html = f"""<!DOCTYPE html>
+    html_salida = f"""<!DOCTYPE html>
 <html lang="es">
 <head>
 <meta charset="utf-8">
@@ -88,8 +89,8 @@ def generar_dashboard_html(estado: dict) -> str:
 <section>
 <h2>Tiempo</h2>
 <p>Horas libres por semana: {tiempo["horas_libres_semana"]}</p>
-<p>Trabajo: {trabajo["empresa"]} - {trabajo["puesto"]} ({trabajo["horas_semana"]}h, {trabajo["estado"]})</p>
-<p>Máster: {master["nombre"]} - {master_fecha_html}</p>
+<p>Trabajo: {html.escape(str(trabajo["empresa"]))} - {html.escape(str(trabajo["puesto"]))} ({trabajo["horas_semana"]}h, {html.escape(str(trabajo["estado"]))})</p>
+<p>Máster: {html.escape(str(master["nombre"]))} - {master_fecha_html}</p>
 </section>
 <section>
 <h2>Personal</h2>
@@ -109,7 +110,7 @@ def generar_dashboard_html(estado: dict) -> str:
 </body>
 </html>
 """
-    return html
+    return html_salida
 
 
 def main() -> None:
@@ -117,8 +118,8 @@ def main() -> None:
     ruta_dashboard = Path(__file__).parent.parent / "dashboard.html"
 
     estado = json.loads(ruta_estado.read_text(encoding="utf-8"))
-    html = generar_dashboard_html(estado)
-    ruta_dashboard.write_text(html, encoding="utf-8")
+    html_salida = generar_dashboard_html(estado)
+    ruta_dashboard.write_text(html_salida, encoding="utf-8")
 
 
 if __name__ == "__main__":
