@@ -1,12 +1,12 @@
 {
-  "calendario": { "fecha_simulada": "2028-03-13", "semana_numero": 63 },
+  "calendario": { "fecha_simulada": "2028-12-25", "semana_numero": 104 },
   "economia": {
-    "dinero_disponible": 9660,
+    "dinero_disponible": 13475,
     "deudas": 0,
     "ingresos_mensuales": [
       { "fuente": "Coordinación atletismo", "importe": 250 }
     ],
-    "gastos_mensuales": 1270,
+    "gastos_mensuales": 3085,
     "objetivo_colchon_autonomo": {
       "minimo": 15000,
       "maximo": 20000,
@@ -20,9 +20,9 @@
     "atletismo": { "rol": "Coordinación y entrenamientos", "horas_semana": 6 }
   },
   "personal": {
-    "energia": 35,
-    "estres": 36,
-    "reputacion_construccion": 88,
+    "energia": 58,
+    "estres": 38,
+    "reputacion_construccion": 93,
     "contactos": [
       { "nombre": "Mikel (compañero de atletismo)", "relacion": "contacto personal", "nota": "primer trabajo completado: habitación pintada y grieta arreglada, cobrado 220 € en efectivo sin factura; contento con el resultado" },
       { "nombre": "Su padre", "relacion": "familia, ex-albañil", "nota": "ayudó con Berta y con el piso de Puig durante la semana fuerte de julio; sigue dispuesto a seguir echando una mano" },
@@ -44,13 +44,17 @@
       { "nombre": "Óptica Vilar (negocio local)", "relacion": "cliente de negocio", "nota": "repintó la óptica entera (sala de espera y trastienda) fuera de horario comercial para no afectar las ventas. Cobrados 650 €, su primer cliente de negocio propiamente dicho, no un particular. Le ha referido a otro negocio para enero/febrero (700 €)." },
       { "nombre": "Sr. Puig (cuarto y quinto inmueble)", "relacion": "cliente recurrente", "nota": "cuarto trabajo en el último trimestre de 2027 (500 €) y un quinto en enero de 2028 (550 €); ya es, con diferencia, su cliente más repetido. Un sexto trabajo se retrasó dos semanas por la gripe de Raghib; lo entendió sin problema." },
       { "nombre": "Negocio referido por Óptica Vilar", "relacion": "cliente de negocio", "nota": "repintado de oficina referido por Óptica Vilar; cobrados 700 €." },
-      { "nombre": "Toni (amigo)", "relacion": "colaborador informal, sin alta", "nota": "ha ayudado en varios trabajos de enero-febrero (unos 400 € pagados en efectivo en total). Se hizo un corte leve en una obra con una herramienta; no fue grave, pero fue el primer susto real de lo que se habló al empezar esta colaboración: sin alta, sin cobertura ninguna si pasa algo de verdad." }
+      { "nombre": "Toni (amigo)", "relacion": "colaborador informal, sin alta", "nota": "ha ayudado en varios trabajos de enero-febrero (unos 400 € pagados en efectivo en total). Se hizo un corte leve en una obra con una herramienta; no fue grave, pero fue el primer susto real de lo que se habló al empezar esta colaboración: sin alta, sin cobertura ninguna si pasa algo de verdad." },
+      { "nombre": "Toni (amigo)", "relacion": "colaborador autónomo (RETA) desde abril 2028", "nota": "tras el susto del corte, se dio de alta como autónomo para facturar sus días de ayuda en obra en vez de seguir cobrando en efectivo sin ningún alta." },
+      { "nombre": "Pedro y Ana (reforma de baño grande)", "relacion": "cliente, trabajo completado", "nota": "reforma de baño completa en mayo 2028, 2.300 € cobrados en total. Un error al medir el alicatado redujo algo el margen calculado, pero no afectó al cliente ni al resultado final." },
+      { "nombre": "Toni (amigo)", "relacion": "primer empleado, contrato desde octubre 2028", "nota": "contratado como oficial de construcción con contrato según el convenio provincial de la construcción y alta en el Régimen General de la Seguridad Social, tras meses colaborando bien como autónomo. Nómina y Seguridad Social a cargo de la empresa: unos 1.800 €/mes." },
+      { "nombre": "Familia Soler", "relacion": "cliente, trabajo completado", "nota": "reforma integral de un piso (cocina, baño y dos habitaciones) por fases, octubre-noviembre 2028; el trabajo más grande cerrado hasta la fecha, pagado en su totalidad. Han dicho que lo recomendarán a varios vecinos del edificio." }
     ],
     "formacion": [
       "Grado en Relaciones Laborales y Recursos Humanos",
       "Máster en Prevención de Riesgos Laborales (finalizado, aprobado)"
     ],
-    "conocimiento_construccion": "ya dado de alta como autónomo, con gestoría propia, formación cerrada (grado y máster) y tiempo completo real. Tras meses sin parar de verdad, su propio cuerpo le paró a él: una gripe le tuvo una semana fuera de juego. Descubrió que, como autónomo al corriente del RETA, sí tiene derecho a una baja por incapacidad temporal, aunque con la tarifa plana la prestación sería muy baja — no le compensó el papeleo para una semana, pero ahora sabe que existe."
+    "conocimiento_construccion": "autónomo con gestoría propia, formación cerrada (grado y máster de PRL) y ahora también empleador: tras meses colaborando con Toni como autónomo, lo contrató en octubre de 2028 como su primer oficial con contrato y Seguridad Social. Pasó su primera inspección de Trabajo con todo en orden, gracias en parte a su propia formación de PRL. Las declaraciones trimestrales de IVA e IRPF son ya una rutina del negocio. Se plantea, sin haber decidido nada todavía, si en 2029 le convendría dejar de ser autónomo y constituir una sociedad limitada."
   },
   "empresa": {
     "estado": "activa",
@@ -68,9 +72,16 @@
       { "cliente": "Varios (referidos pequeños)", "estado": "completado", "mes": "octubre-diciembre 2027" },
       { "cliente": "Sr. Puig (quinto inmueble)", "estado": "completado", "mes": "enero 2028" },
       { "cliente": "Reforma pequeña de cocina (con Toni)", "estado": "completado", "mes": "enero 2028" },
-      { "cliente": "Negocio referido por Óptica Vilar", "estado": "completado", "mes": "febrero 2028" }
+      { "cliente": "Negocio referido por Óptica Vilar", "estado": "completado", "mes": "febrero 2028" },
+      { "cliente": "Sr. Puig (sexto inmueble)", "estado": "completado", "mes": "marzo 2028" },
+      { "cliente": "Pedro y Ana (reforma de baño grande)", "estado": "completado", "mes": "mayo 2028" },
+      { "cliente": "Varios (trabajos de verano, incl. exterior)", "estado": "completado", "mes": "julio 2028" },
+      { "cliente": "Familia Soler (reforma integral de piso)", "estado": "completado", "mes": "octubre-noviembre 2028" },
+      { "cliente": "Varios pequeños (cierre de año)", "estado": "completado", "mes": "diciembre 2028" }
     ],
-    "empleados": [],
+    "empleados": [
+      { "nombre": "Toni", "puesto": "Oficial de construcción", "tipo_contrato": "contrato según convenio provincial de la construcción, alta en el Régimen General de la Seguridad Social", "fecha_alta": "2028-10-02", "coste_mensual_aprox": 1800 }
+    ],
     "cuentas": { "caja": 0, "deudas": 0 }
   },
   "historial_eventos": [
@@ -124,6 +135,28 @@
     { "semana": 58, "resumen": "Más trabajos pequeños y un negocio referido por Óptica Vilar (repintado de oficina, 700 €). Entra febrero: atletismo (+250 €) y gastos fijos (-1.270 €). Toni cobrado en total unos 400 € por su ayuda en el periodo." },
     { "semana": 60, "resumen": "Decidió seguir igual, sin tocar lo de Toni ni parar a descansar. Completó dos trabajos más (400 € en total, -100 € para Toni, -60 € de material), con la energía bajando otra vez hasta mínimos." },
     { "semana": 61, "resumen": "El cuerpo paró lo que la cabeza no quería parar: una gripe fuerte le tuvo una semana entera sin poder trabajar. Tuvo que retrasar dos semanas un sexto encargo de Puig, que lo entendió sin problema. Descubrió que como autónomo sí tiene derecho a una baja por incapacidad temporal (aunque con la tarifa plana sería una prestación muy pequeña); no le compensó tramitarla para solo una semana, pero ahora sabe que existe para la próxima vez." },
-    { "semana": 63, "resumen": "Semana de recuperación obligada por la gripe; la energía sube de verdad por primera vez en mucho tiempo, no por decisión suya sino porque no le quedó otra. Entra marzo: atletismo (+250 €) y gastos fijos (-1.270 €)." }
+    { "semana": 63, "resumen": "Semana de recuperación obligada por la gripe; la energía sube de verdad por primera vez en mucho tiempo, no por decisión suya sino porque no le quedó otra. Entra marzo: atletismo (+250 €) y gastos fijos (-1.270 €)." },
+    { "semana": 64, "resumen": "Terminó con su padre el sexto encargo de Puig, retrasado dos semanas por la gripe: cobrados 500 €, menos 40 € de material. Decidió, por primera vez, no llenar la semana de descanso con más trabajo nuevo en cuanto se sintió algo mejor." },
+    { "semana": 65, "resumen": "Tras el corte de Toni de semanas atrás, contrató un seguro de responsabilidad civil profesional para la actividad (180 €, pago anual) que cubre daños a terceros durante una obra. Empezó también a mirar, sin decidir nada todavía, cómo sacar a Toni de trabajar sin ninguna cobertura: que se dé de alta él mismo como autónomo y facture por obra, o contratarlo con nómina." },
+    { "semana": 66, "resumen": "Entra abril: atletismo (+250 €) y gastos fijos, ahora con el seguro de responsabilidad civil amortizado al mes (-1.285 €). Decidió que Toni se dé de alta como autónomo (RETA) y empiece a facturarle sus días de ayuda en obra en vez de seguir cobrando en efectivo sin ningún alta: resuelve el riesgo de un accidente sin cobertura, aunque de momento sigue siendo colaboración puntual, no un contrato fijo." },
+    { "semana": 68, "resumen": "Encadenó varios trabajos pequeños y medianos referidos por clientes anteriores, con Toni ya facturando sus días como autónomo. Cerró el mes con buen ritmo y sin ningún incidente." },
+    { "semana": 70, "resumen": "Entra mayo: atletismo (+250 €) y gastos fijos (-1.285 €). Por recomendación de Laura y David, le llegó un cliente nuevo (Pedro y Ana) con una reforma de baño grande, parecida a la que hizo el año pasado, pero esta vez organizada con más confianza desde el principio." },
+    { "semana": 72, "resumen": "Al medir el alicatado del baño de Pedro y Ana se equivocó por poco en los metros cuadrados reales; el margen calculado se redujo algo al comprar el material de verdad, sin poner en riesgo el trabajo. Tomó nota de medir dos veces antes de presupuestar la próxima vez." },
+    { "semana": 74, "resumen": "Terminó la reforma del baño de Pedro y Ana con su padre y Toni echando una mano puntual. Cliente muy contento; cobrados los 2.300 € pactados en total." },
+    { "semana": 75, "resumen": "Entra junio: atletismo (+250 €) y gastos fijos (-1.285 €). Un cliente nuevo le enseñó un presupuesto de la competencia más barato para un trabajo pequeño; en vez de igualar el precio, le explicó que el suyo incluye factura con IVA, materiales de calidad y seguro de responsabilidad civil, y el cliente aceptó pagar su precio." },
+    { "semana": 77, "resumen": "Un cliente de un trabajo de junio se retrasó más de un mes en pagar una factura ya emitida. Le hizo un seguimiento firme pero cordial, sin amenazar la relación, y acabó cobrando sin tener que insistir una tercera vez." },
+    { "semana": 79, "resumen": "Entra julio: atletismo (+250 €) y gastos fijos (-1.285 €). Encadenó varios trabajos de verano, incluido repintar el exterior de una casa aprovechando días secos seguidos. Le tocó también presentar la declaración trimestral de IVA e IRPF con cifras ya grandes: con la gestoría, apartó con tiempo el dinero que sabía que tendría que liquidar." },
+    { "semana": 81, "resumen": "Liquidó la declaración trimestral (modelo 303 y 130): 700 € entre IVA e IRPF del segundo trimestre. Esta vez no le pilló por sorpresa, porque ya lo tenía apartado desde que empezó a facturar más." },
+    { "semana": 84, "resumen": "Entra agosto: atletismo (+250 €) y gastos fijos (-1.285 €). Como en años anteriores, la demanda bajó bastante en agosto. Esta vez, en vez de llenar el hueco con más trabajo como hacía antes, aprovechó de verdad las semanas más flojas para descansar y se compró herramienta mejor (una amoladora y un nivel láser) con parte de lo ahorrado." },
+    { "semana": 87, "resumen": "Hizo un par de trabajos pequeños que le salieron en pleno agosto, sin forzar el ritmo del resto del mes." },
+    { "semana": 88, "resumen": "Entra septiembre: atletismo (+250 €) y gastos fijos (-1.285 €). Con la vuelta al cole, la demanda de reformas repuntó de golpe. Le llegó un lead grande: la familia Soler quiere reformar un piso entero (cocina, baño y dos habitaciones) antes de mudarse, el trabajo más grande que le han ofrecido hasta ahora." },
+    { "semana": 90, "resumen": "Cerró presupuesto con la familia Soler: una reforma integral por fases, a ejecutar entre octubre y noviembre. Al verlo en el calendario, se dio cuenta de que ni él solo ni con Toni facturando por horas sueltas iban a poder sacarlo adelante sin agobiarse otra vez." },
+    { "semana": 92, "resumen": "Entra octubre: atletismo (+250 €) y gastos fijos, que suben de golpe a 3.085 €/mes al contratar formalmente a Toni como oficial de construcción, con contrato según el convenio provincial de la construcción y alta en el Régimen General de la Seguridad Social (nómina y cuota de empresa: unos 1.800 €/mes). Es la primera vez que Raghib es, de verdad, el empleador de alguien, con EPIs obligatorios y su propia formación de PRL aplicada ahora a otra persona. Empezó la reforma de los Soler con Toni ya contratado." },
+    { "semana": 94, "resumen": "Avanzó la reforma de los Soler a buen ritmo. Una semana de lluvia seguida retrasó un par de días el trabajo exterior previsto (una terraza pequeña dentro del mismo encargo), sin mayor problema porque el calendario tenía margen." },
+    { "semana": 96, "resumen": "Un inspector de Trabajo y Seguridad Social se presentó sin avisar en la obra de los Soler. Revisó las altas y los EPIs de Toni; al tenerlo todo en orden gracias al contrato correcto y a su propia formación de PRL, la visita no fue a ningún lado. Primera vez que una decisión tomada por precaución meses atrás le evita un problema real." },
+    { "semana": 97, "resumen": "Entra noviembre: atletismo (+250 €) y gastos fijos (-3.085 €). Terminó la reforma de los Soler, que quedaron encantados y pagaron el resto de lo pactado; es, con diferencia, el trabajo más grande que ha cerrado." },
+    { "semana": 99, "resumen": "Liquidó la declaración trimestral del tercer trimestre (modelo 303 y 130): 650 € entre IVA e IRPF, ya una rutina más del negocio. Los Soler le han dicho que lo recomendarán a varios vecinos del edificio." },
+    { "semana": 101, "resumen": "Entra diciembre: atletismo (+250 €) y gastos fijos (-3.085 €). Cerró el año con varios trabajos pequeños de diciembre, bajando el ritmo a propósito para las fiestas. Empezó a plantearse, ahora que tiene un empleado y proyectos grandes, si en 2029 le convendría dejar de ser autónomo y constituir una sociedad limitada — todavía sin decidir nada." },
+    { "semana": 104, "resumen": "Cerró 2028 mirando el año entero: su primer empleado contratado de verdad, un proyecto grande cerrado con los Soler, la reputación subiendo hasta 93 entre sus clientes, y por primera vez en mucho tiempo, energía y estrés en niveles manejables en vez de mínimos históricos. El colchón de ahorro llegó a tocar el objetivo de 15.000-20.000 € en octubre, antes de que los costes de contratar a Toni lo bajaran otra vez — una lección real sobre lo que cuesta crecer de verdad." }
   ]
 }
